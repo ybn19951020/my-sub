@@ -1,0 +1,1897 @@
+# 用户 Karing 实测存活节点，2026-12-17 导入，共 148 个
+proxies:
+- name: wulabing_ven.spread-dev.com
+  type: vmess
+  server: ven.spread-dev.com
+  port: 8566
+  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: ven.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /b27d73a/
+    headers:
+      Host: ven.spread-dev.com
+- name: wulabing_jp1.spread-dev.com
+  type: vmess
+  server: jp1.spread-dev.com
+  port: 9443
+  uuid: 67e61483-73a1-404f-b52a-0879985e92a5
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: jp1.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /18dbbfa4a/
+    headers:
+      Host: jp1.spread-dev.com
+- name: wulabing_hk.spread-dev.com
+  type: vmess
+  server: hk.spread-dev.com
+  port: 8443
+  uuid: 14481f48-ccf2-4b20-ae51-bd3e6db6a583
+  alterId: 2
+  cipher: auto
+  udp: true
+  tls: true
+  servername: hk.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /8795ab73/
+    headers:
+      Host: hk.spread-dev.com
+- name: wulabing_hk4.spread-dev.com
+  type: vmess
+  server: hk4.spread-dev.com
+  port: 8443
+  uuid: 2496d7e8-1746-40ef-9d5d-0ab2ea884377
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: hk4.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /94b655/
+    headers:
+      Host: hk4.spread-dev.com
+- name: wulabing_hk2.spread-dev.com
+  type: vmess
+  server: hk2.spread-dev.com
+  port: 8443
+  uuid: d23d9d73-a57e-4545-8751-384fac1b5e7d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: hk2.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /d7f600c1ba76/
+    headers:
+      Host: hk2.spread-dev.com
+- name: 最强台湾-内部 2〔凤凰71主线〕
+  type: trojan
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  udp: false
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: wulabing_hk3.spread-dev.com
+  type: vmess
+  server: hk3.spread-dev.com
+  port: 8443
+  uuid: fcefe35d-9122-46af-986e-b335af4364f1
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: hk3.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /b41e2c226d/
+    headers:
+      Host: hk3.spread-dev.com
+- name: 最强台湾-内部 1〔凤凰71主线〕
+  type: vless
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9443
+  uuid: bcae8e2c-19fb-4460-bbc0-ca653ed559f5
+  udp: false
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IdibV2K9cq_fcK6y-ARlCocgykEwJrZF5tPFlWDgBEM
+    short-id: 96ac9467
+- name: 东京-8.211.150.75
+  type: vless
+  server: 8.211.150.75
+  port: 56697
+  uuid: 1c6a4944-f1a2-4a16-93c8-1a92f9d18d44
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jsr16BEVIstMHJsqLmXCXQt7dyf8o30Q9UaV2WbH3m8
+- name: VLESS-Reality
+  type: vless
+  server: 69.8.130.157
+  port: 443
+  uuid: 852e57d9-6af4-4a66-a38e-c3bbfcc84485
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MIIOO8NRKlfbHkSq3BsG7JpO_nECCu_lK1XFYUnyJgk
+- name: 入口·台湾·Reality-IP〔凤凰71主线〕
+  type: vless
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 443
+  uuid: f41b5c8a-a81a-463c-acef-e2d0166002f6
+  udp: false
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: W1Ny1QWaeuW5UNVQgk_6VqF3TNdyhHJESVyBtMHk8jE
+    short-id: 9537983ed4d9574e
+- name: wulabing_sg2.spread-dev.com
+  type: vmess
+  server: sg2.spread-dev.com
+  port: 8443
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: sg2.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /a596c1dbbd730/
+    headers:
+      Host: sg2.spread-dev.com
+- name: 43.130.226.85-SS
+  type: ss
+  server: 43.130.226.85
+  port: 443
+  cipher: aes-256-gcm
+  password: Asd1234567@
+  udp: true
+- name: vless
+  type: vless
+  server: 154.12.38.69
+  port: 443
+  uuid: 5816fec8-105a-4a35-a32a-7b8d140ceda5
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.samsung.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: X7Ia0NDfwNAWzm4hI-lBPDSkHER1CVnvvPV22yYmDCg
+    short-id: e8876045
+- name: JP-Tokyo
+  type: vless
+  server: 103.56.219.54
+  port: 443
+  uuid: c1c06b19-89c6-4dac-9d16-7dd9a43511c4
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cMGMqUQwKpNKHcpJKbhLkRWw4gWscQvamTYCXONRJHk
+    short-id: 6b09980b55b4ce5d
+- name: Vultr-REALITY
+  type: vless
+  server: pxy.adom.cc
+  port: 443
+  uuid: 069775a6-50eb-4cbd-a9f7-8e940e10499c
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pGUR8bsALsIVKt4rtn1qbYuW9kDG2BTB-3DuoJjTDls
+    short-id: 0b38693316ac9220
+- name: VLESS WS [mail.666pw.pw]
+  type: vless
+  server: 153.80.242.105
+  port: 443
+  uuid: 6b9e97e7-d29b-41b1-bd09-8ad7ed045aa9
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: mail.666pw.pw
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: mail.666pw.pw
+- name: VLESS gRPC-2081 [TLS]
+  type: vless
+  server: 153.80.242.105
+  port: 2081
+  uuid: 2a8c6a35-6164-4f5c-b72e-878ec6be50c1
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: mail.666pw.pw
+  skip-cert-verify: true
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-80
+- name: Trojan [mail.666pw.pw]
+  type: trojan
+  server: mail.666pw.pw
+  port: 443
+  password: nmmapfYYLB391
+  udp: true
+  sni: mail.666pw.pw
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /trojan-ws
+    headers:
+      Host: mail.666pw.pw
+- name: HK-REALITY
+  type: vless
+  server: 140.150.236.214
+  port: 443
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+- name: 🇩🇪 德国法兰克福原生直连 [Hysteria 2]
+  type: hysteria2
+  server: 84.247.134.50
+  port: 16321
+  password: tJpuHzhe8qoEgqxY
+  ports: 20000-25000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: 84.247.134.50
+  skip-cert-verify: true
+- name: 🇩🇪 德国法兰克福家宽 [VLESS 1&1 166.0]
+  type: vless
+  server: 84.247.134.50
+  port: 16324
+  uuid: b43b5e9c-6e57-4c94-8ec3-0a273cb45323
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: exBhkx3TmzyiEjFbHujQQevs6IegSI_B78eKo3yV9FE
+    short-id: 08e09f0c0725b395
+- name: QQG-LA-HY2
+  type: hysteria2
+  server: 192.6.120.128
+  port: 8443
+  password: 5S8Fm5tmw4aABNSm4Lbt
+  up: 15 Mbps
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 法兰克福-8.209.104.253
+  type: vless
+  server: 8.209.104.253
+  port: 42537
+  uuid: 66c23f08-fcf7-4cf7-8839-62e59b534b7b
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: vIm0MF-YKR-2OttTbHfAp3wdENsW17ZCXZnC3SkBDw0
+- name: QQG-LA
+  type: vless
+  server: 192.6.120.128
+  port: 8443
+  uuid: 8b30d2fc-2dab-4414-a0a5-8319e90b4cb1
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: US-HY2-via-JP
+  type: hysteria2
+  server: 129.146.32.12
+  port: 8443
+  password: wKKwseaLmae3JMw5vp8Ebo8QuXI
+  obfs: salamander
+  obfs-password: DmcbdbUA2lisynHkg0jqY6RAXS4
+  sni: xinsngx.ccwu.cc
+  skip-cert-verify: true
+- name: US-LA-NTT-3
+  type: ss
+  server: 192.220.63.96
+  port: 443
+  cipher: aes-256-gcm
+  password: T7pN4xR9mK2vL8sD6qW3
+  udp: true
+- name: VMISS-LA
+  type: http
+  server: 38.207.188.66
+  port: 443
+  username: vmiss
+  password: 4YRaTBv2rQSa4Q4g7qTG
+  tls: true
+  sni: 38.207.188.66
+  skip-cert-verify: true
+- name: 美西-VLESS-IPv6 (移动专享)
+  type: vless
+  server: 2607:9d00:2000:279::4556:4830
+  port: 443
+  uuid: 2e8c5aa9-dac3-4a00-9bcc-2bd790e081e7
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: avFlvYlvO78WCYqCOKfGMIMrJztGHyBGIk7NAe0R-04
+- name: 办公室
+  type: vless
+  server: us-proxy.qpww.cn
+  port: 443
+  uuid: 11fda8f7-aebb-44ad-9c40-929afa1ac1c7
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dhag4Zd4HT-GR5apUkGJy5jg7UizOsd4ksXqtJgt-B0
+    short-id: 331a219d
+- name: 机场|🇲🇾 马来西亚C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12237
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ygI6ZRl3n_2sdTACiDcpopcdkDXc_4xESK2YO_DPXlM
+    short-id: d160238d
+- name: 666Cloud-US-9929-HY2
+  type: hysteria2
+  server: 38.209.120.146
+  port: 8444
+  password: 174328385a96d67d6d57c741e51a4bf456a8709c4ec6ee9e
+  up: 30 Mbps
+  down: 200 Mbps
+  obfs: salamander
+  obfs-password: d129a96b14c36cf7adb6f727eb5223eb984c9e4edd823d59
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 员工
+  type: vless
+  server: us-proxy.qpww.cn
+  port: 443
+  uuid: f1e2d3c4-b5a6-7987-6e5d-4c3b2a1f0e9d
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dhag4Zd4HT-GR5apUkGJy5jg7UizOsd4ksXqtJgt-B0
+    short-id: 331a219d
+- name: Hysteria2 [UDP/5443]
+  type: hysteria2
+  server: 153.80.242.105
+  port: 5443
+  password: nmmapfYYLB391
+  sni: mail.666pw.pw
+  skip-cert-verify: true
+- name: UK-Reality
+  type: vless
+  server: 194.164.31.175
+  port: 443
+  uuid: 3c82bbe9-ad4c-4c13-a0d7-da693881b02f
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E
+    short-id: a8f46df4
+- name: JP-VLESS-WS443
+  type: vless
+  server: 161.33.197.51
+  port: 443
+  uuid: 113c8028-3865-46dd-ad17-a5ec829a218a
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: evilsngx.ccwu.cc
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /jp-ws-v2
+    headers:
+      Host: evilsngx.ccwu.cc
+- name: JP-REALITY
+  type: vless
+  server: 161.33.197.51
+  port: 443
+  uuid: 113c8028-3865-46dd-ad17-a5ec829a218a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: evilsngx.ccwu.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: KXJnc9cHZ5unfnx4IaxblC7UVdoF9qpYM6ClyYfSBBE
+    short-id: 1b6a0be5c60d1b8f
+- name: US-VPS-8445
+  type: vmess
+  server: 192.220.113.6
+  port: 8445
+  uuid: 650b4b0f-dce5-4f26-a936-e452246a756e
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: www.samsung.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vm
+    headers:
+      Host: www.samsung.com
+- name: 美西-VLESS-IPv4 (电信联通)
+  type: vless
+  server: 198.44.84.50
+  port: 443
+  uuid: 2e8c5aa9-dac3-4a00-9bcc-2bd790e081e7
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: avFlvYlvO78WCYqCOKfGMIMrJztGHyBGIk7NAe0R-04
+- name: 666Cloud-US-9929-AnyTLS
+  type: anytls
+  server: 38.209.120.146
+  port: 8443
+  password: 0cddd90f229c07f58e99e4bb1a4f86a2cd9f06d7a66c97af
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  idle-session-check-interval: 30
+  idle-session-timeout: 30
+  min-idle-session: 0
+- name: JP-HY2-HOP
+  type: hysteria2
+  server: 161.33.197.51
+  port: 8443
+  password: a0ngSwEvNFYbKVcIMWJcYYUkIDQ
+  ports: 22000-39999
+  hop-interval: 30
+  up: 100 Mbps
+  down: 800 Mbps
+  obfs: salamander
+  obfs-password: 4kXEs0sS_8mLytCLj8TSM-ghl-w
+  sni: evilsngx.ccwu.cc
+  skip-cert-verify: true
+- name: Trojan-80 [HTTP]
+  type: trojan
+  server: 153.80.242.105
+  port: 80
+  password: nmmapfYYLB391
+  udp: true
+  network: ws
+  ws-opts:
+    path: /trojan-80
+    headers:
+      Host: 153.80.242.105
+- name: US-VLESS-WS443-B
+  type: vless
+  server: 129.146.32.12
+  port: 443
+  uuid: 16ae555d-d7ba-45b8-b9a7-094c43c6f530
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: cpabundle.ccwu.cc
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /859231c3f841833b62f8f653
+    headers:
+      Host: cpabundle.ccwu.cc
+- name: VLESS WS-80 [HTTP]
+  type: vless
+  server: 153.80.242.105
+  port: 80
+  uuid: d4e5f6a7-b8c9-4d0e-8f1a-2b3c4d5e6f7a
+  udp: true
+  packet-encoding: xudp
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless-ws-80
+    headers:
+      Host: 153.80.242.105
+- name: JP-HY2-via-US
+  type: hysteria2
+  server: 161.33.197.51
+  port: 8443
+  password: a0ngSwEvNFYbKVcIMWJcYYUkIDQ
+  ports: 22000-28000
+  hop-interval: 30
+  up: 100 Mbps
+  down: 800 Mbps
+  obfs: salamander
+  obfs-password: 4kXEs0sS_8mLytCLj8TSM-ghl-w
+  sni: evilsngx.ccwu.cc
+  skip-cert-verify: true
+- name: SE-CloudRun
+  type: vless
+  server: edge-se-stockholm-g2lhh52xzq-ma.a.run.app
+  port: 443
+  uuid: d4e5f6a7-b8c9-4d0e-a1b2-c3d4e5f6a7b8
+  udp: false
+  packet-encoding: xudp
+  tls: true
+  servername: edge-se-stockholm-g2lhh52xzq-ma.a.run.app
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-v1
+    headers:
+      Host: edge-se-stockholm-g2lhh52xzq-ma.a.run.app
+- name: 机场|🇻🇳 越南C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12240
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1n6AKfWt8xmm6WokuiLnRp_9mTf4x05eM-rHmuf64gA
+    short-id: b5437cb3
+- name: wulabing_sv.spread-dev.com
+  type: vmess
+  server: sv.spread-dev.com
+  port: 8443
+  uuid: 8efb6182-772e-4bfc-b667-8bd9cb451c28
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: sv.spread-dev.com
+  network: ws
+  ws-opts:
+    path: /ab6fb793/
+    headers:
+      Host: sv.spread-dev.com
+- name: Oracle1-2053
+  type: vless
+  server: node1.565651.xyz
+  port: 2053
+  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: 4cec9735d61bb53e
+- name: us
+  type: vless
+  server: 161.153.98.253
+  port: 8881
+  uuid: 9cd300ac-3585-4b3d-a028-3297b2591c10
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: j96HQ4XxpGkr3KESDg3uIBkWFlzgz5HQCsT8DchoJ0c
+- name: 服务器
+  type: vless
+  server: us-proxy.qpww.cn
+  port: 443
+  uuid: b1c2d3e4-f5a6-7b8c-9d0e-1f2a3b4c5d6e
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dhag4Zd4HT-GR5apUkGJy5jg7UizOsd4ksXqtJgt-B0
+    short-id: 331a219d
+- name: US-HY2-HOP
+  type: hysteria2
+  server: 129.146.32.12
+  port: 8443
+  password: wKKwseaLmae3JMw5vp8Ebo8QuXI
+  ports: 22000-39999
+  hop-interval: 30
+  obfs: salamander
+  obfs-password: DmcbdbUA2lisynHkg0jqY6RAXS4
+  sni: xinsngx.ccwu.cc
+  skip-cert-verify: true
+- name: US-VLESS-via-JP
+  type: vless
+  server: 129.146.32.12
+  port: 443
+  uuid: 16ae555d-d7ba-45b8-b9a7-094c43c6f530
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: cpa.evilsngx.ccwu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /859231c3f841833b62f8f653
+    headers:
+      Host: cpa.evilsngx.ccwu.cc
+- name: US-VLESS-via-JPWS
+  type: vless
+  server: 129.146.32.12
+  port: 443
+  uuid: 16ae555d-d7ba-45b8-b9a7-094c43c6f530
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: cpa.evilsngx.ccwu.cc
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /859231c3f841833b62f8f653
+    headers:
+      Host: cpa.evilsngx.ccwu.cc
+- name: 机场|🇹🇭 泰国C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12238
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SsSB6COg_c8_SQTfwXSdDvClJBhWy1_uBS_kZ5lu6HU
+    short-id: 711405c1
+- name: CF-WS-tool.toolfable.com-2087
+  type: vless
+  server: tool.toolfable.com
+  port: 443
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: tool.toolfable.com
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /70079ed6b1a3
+    headers:
+      Host: tool.toolfable.com
+- name: Hysteria2-PortHop
+  type: hysteria2
+  server: 107.173.17.66
+  port: 443
+  password: xCNU8GGHefXhZtQC3myQynW6FxTVetaIsPjthCFD9tc
+  ports: 40000-40100
+  hop-interval: 30
+  sni: ym.20040302.xyz
+  skip-cert-verify: false
+  alpn:
+  - h3
+- name: CH-CloudRun
+  type: vless
+  server: edge-ch-zurich-g2lhh52xzq-oa.a.run.app
+  port: 443
+  uuid: d4e5f6a7-b8c9-4d0e-a1b2-c3d4e5f6a7b8
+  udp: false
+  packet-encoding: xudp
+  tls: true
+  servername: edge-ch-zurich-g2lhh52xzq-oa.a.run.app
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-v1
+    headers:
+      Host: edge-ch-zurich-g2lhh52xzq-oa.a.run.app
+- name: TW-HY2-HOP
+  type: hysteria2
+  server: 35.206.242.94
+  port: 8443
+  password: KdZE00hMJnloIw9K3UyOkeevjjWNmvw
+  ports: 20000-39999
+  hop-interval: 30
+  up: 100 Mbps
+  down: 500 Mbps
+  obfs: salamander
+  obfs-password: 3uwmegtCNbtOhSkSfRhUW85vhLi3hkTP
+  sni: evilsngx.ccwu.cc
+  skip-cert-verify: true
+- name: Oracle1-443
+  type: vless
+  server: node1.565651.xyz
+  port: 443
+  uuid: fea92fee-3202-43bf-bca5-ff06db0f95c0
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: ed9e79c488173f57
+- name: Oracle1-22-MUX
+  type: vless
+  server: node1.565651.xyz
+  port: 22
+  uuid: d42c31f4-0736-4b37-960d-48d61de4d5e3
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
+    short-id: e51e1b2ebf5a831f
+- name: 🇺🇸 美国US2原生直连 [Hysteria 2]
+  type: hysteria2
+  server: 192.74.249.84
+  port: 46321
+  password: 3fU6PRWIHbPwd3ygl1Gxsg
+  ports: 20000-25000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: 192.74.249.84
+  skip-cert-verify: true
+- name: 🇯🇵 日本原生直连 [VLESS]
+  type: vless
+  server: fq.94software.com
+  port: 443
+  uuid: 9c20289f-fecd-4cfd-983b-67a8bc67161d
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: w08T7idV3J3KaPklwQQwQSqlOTRuBVucot_aHYmIEx8
+    short-id: c89f3ffd3f590d2a
+- name: CloudCone-VMess-Compatible
+  type: vmess
+  server: 66.154.101.91
+  port: 2083
+  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+- name: Oracle2-2053
+  type: vless
+  server: node2.565651.xyz
+  port: 2053
+  uuid: fa13a9f7-5cba-4dca-b6b7-c14953f0ac65
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 2235c8526bc59d67
+- name: HK-IPv6-直连3
+  type: vless
+  server: 2a0e:97c0:3f0:1::1fa0
+  port: 443
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+- name: HK-IPv6-直连4
+  type: vless
+  server: 2a0e:97c0:3f0:1::1f9f
+  port: 443
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+- name: TW-HY2-via-US
+  type: hysteria2
+  server: 35.206.242.94
+  port: 8443
+  password: KdZE00hMJnloIw9K3UyOkeevjjWNmvw
+  up: 100 Mbps
+  down: 500 Mbps
+  obfs: salamander
+  obfs-password: 3uwmegtCNbtOhSkSfRhUW85vhLi3hkTP
+  sni: evilsngx.ccwu.cc
+  skip-cert-verify: true
+- name: Oracle2-22-MUX
+  type: vless
+  server: node2.565651.xyz
+  port: 22
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+- name: 🇺🇲 美国 Trojan
+  type: trojan
+  server: 45.78.4.8
+  port: 4016
+  password: 955d4050-3152-42e3-b55a-79958c4566bc
+  udp: true
+  sni: 45.78.4.8
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: Oracle2-443
+  type: vless
+  server: node2.565651.xyz
+  port: 443
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+- name: US-VLESS-TLS
+  type: vless
+  server: 107.172.129.159
+  port: 443
+  uuid: 3ea5cf12-df7b-420e-b209-4d0dea092f6c
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+- name: ss-server
+  type: ss
+  server: 43.166.8.75
+  port: 49152
+  cipher: aes-256-gcm
+  password: D0VR1K79WHzxbUYwhVV0MIUjTTFKA7IC
+  udp: true
+- name: HK-IPv6-直连2
+  type: vless
+  server: 2a0e:97c0:3f0:1::1fa1
+  port: 443
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+- name: 🇩🇪 德国法兰克福原生直连 [VLESS]
+  type: vless
+  server: 84.247.134.50
+  port: 16322
+  uuid: b43b5e9c-6e57-4c94-8ec3-0a273cb45323
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: exBhkx3TmzyiEjFbHujQQevs6IegSI_B78eKo3yV9FE
+    short-id: 08e09f0c0725b395
+- name: 机场|🇦🇺 澳大利亚C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12245
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ggNMK4q--I94VCgVaufSkCNZ4UBjxsBpVjyD1Iz7yTM
+    short-id: beee7802
+- name: 🇺🇸 美国US2原生直连 [TUIC v5]
+  type: tuic
+  server: 192.74.249.84
+  port: 56321
+  uuid: c03b58ea-4149-4d29-970c-92b09cec4411
+  password: 3fU6PRWIHbPwd3ygl1Gxsg
+  congestion-controller: bbr
+  disable-sni: false
+  sni: 192.74.249.84
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: 🇺🇸 [默认CDN-WS] VLESS-WS-2053
+  type: vless
+  server: 3xui.294050.xyz
+  port: 2053
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: 3xui.294050.xyz
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /8zcqr5rkr9
+    headers:
+      Host: 3xui.294050.xyz
+- name: 🇺🇸 [直连极速-防封首选] VLESS-Reality-443
+  type: vless
+  server: 172.245.247.44
+  port: 443
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: s4dfYCFjMCe5YaiPRUUW9lXHbYaj1xwmnxqWvG-viQM
+    short-id: a86f2a79bb2d0192
+- name: HK-IPv6-直连1
+  type: vless
+  server: 2a0e:97c0:3f0:1::1f93
+  port: 443
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+- name: 🇩🇪 德国法兰克福家宽 [Hysteria 2 1&1 166.0]
+  type: hysteria2
+  server: 84.247.134.50
+  port: 16324
+  password: tJpuHzhe8qoEgqxY
+  ports: 25001-30000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: 84.247.134.50
+  skip-cert-verify: true
+- name: HK-IPv6-直连5
+  type: vless
+  server: 2a0e:97c0:3f0:1::1f9e
+  port: 443
+  uuid: 52644b50-b86f-4713-907a-4d4428753e4a
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Mt4gP9rZk8F7HpHsPmMe5vzyXPiaFSYSyS5DBidReRM
+- name: vless-ws [sub.navs.eu.org]
+  type: vless
+  server: dl.xn--55qt3ehx2d.online
+  port: 443
+  uuid: 8d74763f-5e06-48d6-bd36-594eadbc1ca8
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: dl.xn--55qt3ehx2d.online
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /f8e3e488e4b06f6e
+    headers:
+      Host: dl.xn--55qt3ehx2d.online
+- name: 🇯🇵 日本东京家宽 [VLESS Level3 82.223]
+  type: vless
+  server: fq.94software.com
+  port: 36715
+  uuid: 9c20289f-fecd-4cfd-983b-67a8bc67161d
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: w08T7idV3J3KaPklwQQwQSqlOTRuBVucot_aHYmIEx8
+    short-id: c89f3ffd3f590d2a
+- name: 🇯🇵 日本东京家宽 [Hysteria 2 Level3 82.223]
+  type: hysteria2
+  server: fq.94software.com
+  port: 36715
+  password: Okmc-SFSYUSNOEfL
+  ports: 25001-30000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: fq.94software.com
+- name: 🇯🇵 日本原生直连 [Hysteria 2]
+  type: hysteria2
+  server: fq.94software.com
+  port: 36713
+  password: Okmc-SFSYUSNOEfL
+  ports: 20000-25000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: fq.94software.com
+- name: baozi-US-SS
+  type: ss
+  server: 149.28.234.125
+  port: 443
+  cipher: 2022-blake3-aes-128-gcm
+  password: zcPAz3Sj2qHp4wCOQ+mzgA==
+  udp: true
+- name: TW-VLESS-via-JPWS
+  type: vless
+  server: static.pccccc.cc.cd
+  port: 443
+  uuid: 84fe54ef-a689-4e1f-9740-49ae2d8fc068
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: QN1Gilx9GHPc2ZIK3pb6Ro1ywVG3zq4fvSFnsGoT3TE
+    short-id: 5ac28b97727776cb
+- name: 🇸🇬 甲骨文[新加坡]-VLESS-TLS极速-永久有效
+  type: vless
+  server: of.interviewpig.xyz
+  port: 443
+  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: of.interviewpig.xyz
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+- name: JP-6-SS
+  type: ss
+  server: '2a12:bec0:164:1268::'
+  port: 8444
+  cipher: aes-256-gcm
+  password: b20ac5694a34b95dc2fe148bdaa43b22
+  udp: true
+- name: SYD-HY2-HOP
+  type: hysteria2
+  server: 152.67.107.101
+  port: 8443
+  password: MaHRg3B0CEZSo42F3NDudaQZAdit5TI
+  ports: 22000-39999
+  hop-interval: 30
+  up: 100 Mbps
+  down: 500 Mbps
+  obfs: salamander
+  obfs-password: XglcLb86Z2OjqE0zScMbTM2cCX8FELau
+  sni: evilsngx.ccwu.cc
+  skip-cert-verify: true
+- name: VLESS-WS-TLS-Cloudflare
+  type: vless
+  server: cdn.20040302.xyz
+  port: 443
+  uuid: fbcfe1ed-7a69-4992-83a2-e08affad208f
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: cdn.20040302.xyz
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /603094097529b1683497e38d624c0de467e0e7ac
+    headers:
+      Host: cdn.20040302.xyz
+- name: 机场|🇦🇪 阿联酋C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12281
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: FWO1DgAVYecq4zbbgxlbcZ6UwJflQ6I0ZBQQ_Du0i1U
+    short-id: d2c76b8f
+- name: 🇺🇸 美国家宽-Verizon专线 [US2] [Hysteria 2 纯净 9.249]
+  type: hysteria2
+  server: 192.74.249.84
+  port: 46325
+  password: 3fU6PRWIHbPwd3ygl1Gxsg
+  ports: 30001-35000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: 192.74.249.84
+  skip-cert-verify: true
+- name: TW-6-VL
+  type: vless
+  server: '2a12:bec0:162:47d::'
+  port: 8443
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡纯净家宽 [日本中转] [Hysteria 2 Level3 212.42]
+  type: hysteria2
+  server: fq.94software.com
+  port: 36717
+  password: Okmc-SFSYUSNOEfL
+  ports: 30001-35000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: fq.94software.com
+- name: SYD-HY2
+  type: hysteria2
+  server: 152.67.107.101
+  port: 8443
+  password: MaHRg3B0CEZSo42F3NDudaQZAdit5TI
+  up: 100 Mbps
+  down: 500 Mbps
+  obfs: salamander
+  obfs-password: XglcLb86Z2OjqE0zScMbTM2cCX8FELau
+  sni: evilsngx.ccwu.cc
+  skip-cert-verify: true
+- name: vless-tcp
+  type: vless
+  server: 47.85.133.20
+  port: 8900
+  uuid: a348cc34-1655-4cc0-8c31-6ab1992c7ed9
+  udp: true
+  packet-encoding: xudp
+  tls: false
+- name: SYD-VLESS-via-JPWS
+  type: vless
+  server: 152.67.107.101
+  port: 443
+  uuid: b0405863-3d2e-4ccd-a63d-9a643631df4c
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: lw-syd.evilsngx.ccwu.cc
+  client-fingerprint: safari
+  reality-opts:
+    public-key: gjrrfFn3vDC7wEL4ODZd1UsjNb1ikUnhllsgO02mknk
+    short-id: 3015c97526e4ea29
+- name: 🇸🇬 新加坡纯净家宽 [日本中转] [VLESS Level3 212.42]
+  type: vless
+  server: fq.94software.com
+  port: 36717
+  uuid: 9c20289f-fecd-4cfd-983b-67a8bc67161d
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: w08T7idV3J3KaPklwQQwQSqlOTRuBVucot_aHYmIEx8
+    short-id: c89f3ffd3f590d2a
+- name: SYD-VLESS-via-JP
+  type: vless
+  server: 152.67.107.101
+  port: 443
+  uuid: b0405863-3d2e-4ccd-a63d-9a643631df4c
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: lw-syd.evilsngx.ccwu.cc
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: gjrrfFn3vDC7wEL4ODZd1UsjNb1ikUnhllsgO02mknk
+    short-id: 3015c97526e4ea29
+- name: vless-ws
+  type: vless
+  server: 47.85.133.20
+  port: 8443
+  uuid: a348cc34-1655-4cc0-8c31-6ab1992c7ed9
+  udp: true
+  packet-encoding: xudp
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: 47.85.133.20
+- name: JP-6-VL
+  type: vless
+  server: '2a12:bec0:164:1268::'
+  port: 8443
+  uuid: eb7c6559-00f3-4c4a-a71d-9e03a3f89e51
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 🇺🇸 SS-硅谷
+  type: ss
+  server: newdaxia.cloud
+  port: 36666
+  cipher: chacha20-ietf-poly1305
+  password: I1NdqCK5wP7UC4Md4aRp
+  udp: true
+- name: 机场|🇫🇷 法国C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12279
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GipYdQJ2Oc7rk5m59iDBmTpj_GRGejDdNDGFQdQ-Ygo
+    short-id: cf34805c
+- name: 机场|🇨🇴 哥伦比亚C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12250
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: oHOq-hsn3NS_Uq47ET69cMgW6JD0oQbqBTurwk6hNQA
+    short-id: 0698a39f
+- name: 🇭🇰 Wawo-HK-IPv6-1
+  type: vless
+  server: 2400:c620:22:cb:4eaa:ab7c:b3ed:6f5d
+  port: 443
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+- name: 机场|🇸🇦 沙特阿拉伯C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12246
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tyNzTPiLz_RwoTlnkOqGvK5m5Acgmy5OMp33FeC5BFU
+    short-id: 1de0368b
+- name: 机场|🇨🇭 瑞士C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12255
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: mV6pMdS7yczwUdG3izMc2ZnpEF5kV6GyCLYkNldQLVg
+    short-id: 9f7cff23
+- name: 机场|🇩🇪 德国C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12234
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: LgkitOBKsznBud6ewqxciQvIxMsTnJbCLUZ5liF-QBM
+    short-id: 22772add
+- name: 美西-阿里云-8443
+  type: ss
+  server: 47.253.115.56
+  port: 8443
+  cipher: aes-256-gcm
+  password: wl7PFPXFkJ3YrgETfxt1nS6w
+  udp: true
+- name: TW-6-Hy2
+  type: hysteria2
+  server: '2a12:bec0:162:47d::'
+  port: 8445
+  password: tw-hy2-password-2026
+  sni: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 机场|🇮🇹 意大利C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12241
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: MUFs6ir9fGDxO5b8YITpiWRDpx40vfP6UDTKrFiZpEg
+    short-id: 4acc8a97
+- name: 机场|🇪🇸 西班牙C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12243
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Yp_e2a73ATrKaY_bVJBSooq3tY7GIChrqAEoYwiiNDM
+    short-id: 4ca69142
+- name: 机场|🇹🇷 土耳其C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12285
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fVoXSiUcoEnror1iJ6BWsrARjJwM3smDukh0rD3XawE
+    short-id: 06eff879
+- name: 机场|🇱🇻 拉脱维亚C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12257
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: YHTSHURQmuQZDPnLw3RlcRJfnHgLyl2950S7SIJgZzk
+    short-id: e6d5f3c2
+- name: 机场|🇨🇿 捷克C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12273
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: RJWUkKU7LaMLI8E2Ymu-EtxMdJkZYtIKMMtwTIZhuV8
+    short-id: a0427f9b
+- name: 🇭🇰 Wawo-HK-IPv6-5
+  type: vless
+  server: 2400:c620:22:cb:b577:6fe8:4de2:fcd4
+  port: 443
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+- name: 🇭🇰 Wawo-HK-IPv4
+  type: vless
+  server: 213.110.70.181
+  port: 443
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+- name: 🇺🇸 [电信优选-Anycast] VLESS-WS-2053
+  type: vless
+  server: 172.67.172.80
+  port: 2053
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: 3xui.294050.xyz
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /8zcqr5rkr9
+    headers:
+      Host: 3xui.294050.xyz
+- name: 机场|🇧🇬 保加利亚C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12261
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8x6HS-GT-YDYXt4BIJlm4rOFigmCEmOoH5ZjVoegLG4
+    short-id: 7efec949
+- name: 机场|🇫🇮 芬兰C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12271
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: rrsa8g9SHXM1g4WmlWl_O2s04gsALWPlSFSxyUTXRG4
+    short-id: b956c6b2
+- name: 机场|🇷🇴 罗马尼亚C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12259
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 73JT4u2PE1ZbjnMtAf6w_oUX9AfoO6W1f9-6df61Dk4
+    short-id: 9a73d31f
+- name: 🇺🇸 美国家宽-AT&T专线 [US2] [Hysteria 2 纯净 12.104]
+  type: hysteria2
+  server: 192.74.249.84
+  port: 46323
+  password: 3fU6PRWIHbPwd3ygl1Gxsg
+  ports: 25001-30000
+  obfs: salamander
+  obfs-password: SalamanderShield2026
+  sni: 192.74.249.84
+  skip-cert-verify: true
+- name: 机场|🇧🇷 巴西C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12251
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pSuk3TeW8LAak5YnKjCm0IIo_Fn9IO0w24tnIyZvEzo
+    short-id: d4517c17
+- name: 机场|🇵🇱 波兰C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12269
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: xD8d7T4SGgbfJRbWESUOoP6m8gaM1UjW8JfyNemlywk
+    short-id: 5b36c1bf
+- name: 🇭🇰 Wawo-HK-IPv6-2
+  type: vless
+  server: 2400:c620:22:cb:a110:23b6:e6aa:2065
+  port: 443
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+- name: 机场|🇮🇪 爱尔兰C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12266
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: kvuzEeu7mNK6V9MkkQEkzjbjD7AM9rNc4uvleuYK0j8
+    short-id: ec74fff0
+- name: 机场|🇲🇦 摩洛哥-1C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12247
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: A4fp-qLo3xCMKHCCo6HsiQIYPTi6Tmo3vwqOxtE94hg
+    short-id: 6f259eee
+- name: 机场|🇸🇪 瑞典C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12278
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 58Bi_xV07CZyv2CSkqDsoJhX-p0VD756e37REN9fzCY
+    short-id: 1255afe2
+- name: 机场|🇬🇷 希腊C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12270
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 35wJ8kYyRCqAS_qZvBDQD5IrYxjl_wVrzYkzLfRgF2s
+    short-id: '69762884'
+- name: 机场|🇺🇦 乌克兰C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12277
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: wPVqkJn94I9TIMio8k28KRrzQwtli3PHUaIXvG6n-Sc
+    short-id: c098efeb
+- name: 机场|🇮🇱 以色列C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12249
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Y1PZuMT6_17nKvQNGqDN-hHdnJx5PYPl7RGOoKLvZH0
+    short-id: c07ba830
+- name: Kansas City via CDN 1
+  type: vless
+  server: imaginary-warren.video-streams.org
+  port: 443
+  uuid: 48826f40-281e-4ccd-a5bb-e5001c2c6f5d
+  udp: true
+  tls: true
+  servername: imaginary-warren.video-streams.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: imaginary-warren.video-streams.org
+- name: TW-4-Hy2
+  type: hysteria2
+  server: 151.242.189.2
+  port: 8445
+  password: tw-hy2-password-2026
+  sni: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 🇺🇸 [动态优选域名] VLESS-WS-2053
+  type: vless
+  server: cf.090227.xyz
+  port: 2053
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: 3xui.294050.xyz
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /8zcqr5rkr9
+    headers:
+      Host: 3xui.294050.xyz
+- name: KR-CloudRun
+  type: vless
+  server: edge-kr-seoul-g2lhh52xzq-du.a.run.app
+  port: 443
+  uuid: d4e5f6a7-b8c9-4d0e-a1b2-c3d4e5f6a7b8
+  udp: false
+  packet-encoding: xudp
+  tls: true
+  servername: edge-kr-seoul-g2lhh52xzq-du.a.run.app
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-v1
+    headers:
+      Host: edge-kr-seoul-g2lhh52xzq-du.a.run.app
+- name: TW-4-VL
+  type: vless
+  server: 151.242.189.2
+  port: 8443
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
+- name: Kansas City via CDN 2
+  type: vless
+  server: joyfuller-altruists.quick-cdn.net
+  port: 443
+  uuid: 48826f40-281e-4ccd-a5bb-e5001c2c6f5d
+  udp: true
+  tls: true
+  servername: joyfuller-altruists.quick-cdn.net
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+- name: 机场|🇿🇦 南非C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12253
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6y2feTHPFHx-kerTXOL5i-3aRtgNTwc_K_NJoWEeT1o
+    short-id: 7ced8bf8
+- name: 机场|🇨🇱 智利C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12280
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: hCP2tZPqq9vSYImhrTnivmgMEX-hJwjbLwurh1hqoB8
+    short-id: '50281223'
+- name: 机场|🇮🇳 印度C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12254
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Oy1T3qobjyUc6TXweHWfFxoqTsQ_VqywN1pVx5EDYlE
+    short-id: a584b434
+- name: SheepKeeperS-Hysteria2
+  type: hysteria2
+  server: 107.172.90.183
+  port: 45793
+  password: 95b3a584
+  obfs: salamander
+  obfs-password: 8VMq2oZUpITgBqkK
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本原生直连 [TUIC v5]
+  type: tuic
+  server: fq.94software.com
+  port: 56713
+  uuid: 9c20289f-fecd-4cfd-983b-67a8bc67161d
+  password: Okmc-SFSYUSNOEfL
+  congestion-controller: bbr
+  disable-sni: false
+  sni: fq.94software.com
+  alpn:
+  - h3
+- name: 机场|🇲🇦 摩洛哥-2C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12248
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: eEiVx0jHd0xxQdcEKOk3HCGLVEdDtTa_ooCm0SpwOB4
+    short-id: e538edb1
+- name: JP-6-Hy2
+  type: hysteria2
+  server: '2a12:bec0:164:1268::'
+  port: 8445
+  password: jp-hy2-password-2026
+  sni: vps.gwaa.cc
+  skip-cert-verify: true
+- name: 机场|🇨🇦 加拿大C
+  type: vless
+  server: c2j1y3.updatett.com
+  port: 12252
+  uuid: 41437a4d-7226-4fa1-acd0-576a9fefd8f5
+  udp: true
+  flow: xtls-rprx-vision
+  packet-encoding: xudp
+  tls: true
+  servername: bilibili-hk.biliimg.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 4yhRc2hQatRzblNfdey9usldzOxcKVMrGR50VZGvnlE
+    short-id: f8828b04
+- name: 🇺🇸 [电信优选-低丢包] VLESS-WS-2053
+  type: vless
+  server: 104.17.160.1
+  port: 2053
+  uuid: f6b6fab8-5335-42b5-a653-3980f4903279
+  udp: true
+  packet-encoding: xudp
+  tls: true
+  servername: 3xui.294050.xyz
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /8zcqr5rkr9
+    headers:
+      Host: 3xui.294050.xyz
