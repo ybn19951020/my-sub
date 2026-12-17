@@ -1,0 +1,73 @@
+# 打野节点合并订阅（Clash / Mihomo / Clash Verge / FlClash 等导入此文件即可）
+# 来源：Linux.do 公开分享，2026-12-17 整理。客户端会自动拉取下面每个订阅源并合并。
+# 注意：免费/共享节点寿命短、可能随时失效或被限流；重要账号（银行、主邮箱等）不要走这些节点。
+# 某个源失效时，在客户端里删掉对应 provider 即可；我这边每天检查时看到新节点会更新此文件。
+
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+external-controller: 127.0.0.1:9090
+
+proxy-providers:
+  防失联公益:
+    type: http
+    url: "https://234.qzz.io/fsllistyaml"
+    interval: 86400
+    path: ./providers/fangshilian.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  yoyapai免费节点1216:
+    type: http
+    url: "https://freenode.yoyapai.com/2026/12/16-yoyapai.com-clash-vpn-mian-fei-jiedian.yaml"
+    interval: 86400
+    path: ./providers/yoyapai.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  机场一930G-12月19日到期:
+    type: http
+    url: "https://xn--9kqs1ll79d.cc/api/v1/chuixue?token=58cbca1f504f2c2aa4dd4e50f723269a"
+    interval: 3600
+    path: ./providers/airport1.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  机场二997G-12月24日到期:
+    type: http
+    url: "https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260f17f838bbd3b11"
+    interval: 3600
+    path: ./providers/airport2.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    use:
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 机场一930G-12月19日到期
+      - 机场二997G-12月24日到期
+    proxies:
+      - ♻️ 自动选择
+      - DIRECT
+  - name: ♻️ 自动选择
+    type: url-test
+    use:
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 机场一930G-12月19日到期
+      - 机场二997G-12月24日到期
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+
+rules:
+  - MATCH,🚀 节点选择
