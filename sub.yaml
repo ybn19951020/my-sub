@@ -68,6 +68,7 @@ proxy-groups:
       - 长期维护订阅-1218
       - 自购380G-约12月20日到期
     proxies:
+      - 自动最快
       - ♻️ 自动选择
       - DIRECT
   - name: ♻️ 自动选择
@@ -81,6 +82,19 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
+
+  - name: 自动最快
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
 
 rules:
   - MATCH,🚀 节点选择
