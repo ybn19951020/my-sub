@@ -57,6 +57,25 @@ proxy-providers:
       interval: 600
       url: https://www.gstatic.com/generate_204
 
+  长期维护订阅-1218:
+    type: http
+    url: "https://proxy.jimobenpao.com/54a84681-99f5-4cff-b42a-832746b0877d/sub?domain=x.jimobenpao.com&epd=yes&epi=yes&egi=yes&ev=yes&ispUnicom=no&dkby=yes&target=clash"
+    interval: 86400
+    path: ./providers/changqi1218.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  自购380G-约12月20日到期:
+    type: http
+    url: "https://wode-jc.com/sub/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXg4ZGxnNmExbDU3Z3Rxb2Z5bDZrZHRuIiwic3ViIjoiY214OGRsZzZhMWw1N2d0cW9meWw2a2R0biIsInR5cGUiOiJzdWJzY3JpcHRpb24iLCJqdGkiOiIzZGQwODFhMS05MDFiLTRmOWEtOGU2Yi0yNGZjNGU3ZDQ3MGYiLCJpYXQiOjE3OTY0OTI1NzYsImV4cCI6MTc5ODczMjc5OX0.sVbVSpMTucghgKsGZOINReSbT0dbuYyVjmV538jagow"
+    interval: 3600
+    path: ./providers/zigou380g.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -66,6 +85,8 @@ proxy-groups:
       - yoyapai免费节点1216
       - 机场一930G-12月19日到期
       - 机场二997G-12月24日到期
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
     proxies:
       - ♻️ 自动选择
       - DIRECT
@@ -77,6 +98,8 @@ proxy-groups:
       - yoyapai免费节点1216
       - 机场一930G-12月19日到期
       - 机场二997G-12月24日到期
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
