@@ -109,6 +109,58 @@ proxy-groups:
     tolerance: 50
     lazy: true
 
+  - name: 📺流媒体
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+
+  - name: ✈️Telegram
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+
+  - name: 🎮游戏
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+
+  - name: ⬇️下载
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+
 rules:
   - DOMAIN-SUFFIX,openai.com,🤖AI专用
   - DOMAIN-SUFFIX,chatgpt.com,🤖AI专用
@@ -124,4 +176,34 @@ rules:
   - DOMAIN-SUFFIX,perplexity.ai,🤖AI专用
   - DOMAIN-SUFFIX,x.ai,🤖AI专用
   - DOMAIN-SUFFIX,grok.com,🤖AI专用
+  - DOMAIN-SUFFIX,youtube.com,📺流媒体
+  - DOMAIN-SUFFIX,googlevideo.com,📺流媒体
+  - DOMAIN-SUFFIX,ytimg.com,📺流媒体
+  - DOMAIN-SUFFIX,netflix.com,📺流媒体
+  - DOMAIN-SUFFIX,nflxvideo.net,📺流媒体
+  - DOMAIN-SUFFIX,disneyplus.com,📺流媒体
+  - DOMAIN-SUFFIX,hulu.com,📺流媒体
+  - DOMAIN-SUFFIX,hbo.com,📺流媒体
+  - DOMAIN-SUFFIX,max.com,📺流媒体
+  - DOMAIN-SUFFIX,spotify.com,📺流媒体
+  - DOMAIN-SUFFIX,twitch.tv,📺流媒体
+  - DOMAIN-SUFFIX,telegram.org,✈️Telegram
+  - DOMAIN-SUFFIX,t.me,✈️Telegram
+  - DOMAIN-SUFFIX,telegram.me,✈️Telegram
+  - DOMAIN-SUFFIX,tdesktop.com,✈️Telegram
+  - DOMAIN-SUFFIX,steampowered.com,🎮游戏
+  - DOMAIN-SUFFIX,steamcommunity.com,🎮游戏
+  - DOMAIN-SUFFIX,steamstatic.com,🎮游戏
+  - DOMAIN-SUFFIX,epicgames.com,🎮游戏
+  - DOMAIN-SUFFIX,riotgames.com,🎮游戏
+  - DOMAIN-SUFFIX,leagueoflegends.com,🎮游戏
+  - DOMAIN-SUFFIX,battle.net,🎮游戏
+  - DOMAIN-SUFFIX,blizzard.com,🎮游戏
+  - DOMAIN-SUFFIX,xbox.com,🎮游戏
+  - DOMAIN-SUFFIX,playstation.com,🎮游戏
+  - DOMAIN-SUFFIX,nintendo.com,🎮游戏
+  - DOMAIN-SUFFIX,github.com,⬇️下载
+  - DOMAIN-SUFFIX,githubusercontent.com,⬇️下载
+  - DOMAIN-SUFFIX,gitlab.com,⬇️下载
+  - DOMAIN-SUFFIX,sourceforge.net,⬇️下载
   - MATCH,🚀 节点选择
