@@ -96,5 +96,32 @@ proxy-groups:
     tolerance: 50
     lazy: true
 
+  - name: 🤖AI专用
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+
 rules:
+  - DOMAIN-SUFFIX,openai.com,🤖AI专用
+  - DOMAIN-SUFFIX,chatgpt.com,🤖AI专用
+  - DOMAIN-SUFFIX,oaistatic.com,🤖AI专用
+  - DOMAIN-SUFFIX,oaiusercontent.com,🤖AI专用
+  - DOMAIN-SUFFIX,anthropic.com,🤖AI专用
+  - DOMAIN-SUFFIX,claude.ai,🤖AI专用
+  - DOMAIN-SUFFIX,claude.com,🤖AI专用
+  - DOMAIN-SUFFIX,gemini.google.com,🤖AI专用
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖AI专用
+  - DOMAIN-SUFFIX,aistudio.google.com,🤖AI专用
+  - DOMAIN-SUFFIX,bard.google.com,🤖AI专用
+  - DOMAIN-SUFFIX,perplexity.ai,🤖AI专用
+  - DOMAIN-SUFFIX,x.ai,🤖AI专用
+  - DOMAIN-SUFFIX,grok.com,🤖AI专用
   - MATCH,🚀 节点选择
