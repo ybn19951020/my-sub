@@ -161,6 +161,19 @@ proxy-groups:
     tolerance: 50
     lazy: true
 
+  - name: 📱社交
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+
 rules:
   - DOMAIN-SUFFIX,openai.com,🤖AI专用
   - DOMAIN-SUFFIX,chatgpt.com,🤖AI专用
@@ -206,4 +219,18 @@ rules:
   - DOMAIN-SUFFIX,githubusercontent.com,⬇️下载
   - DOMAIN-SUFFIX,gitlab.com,⬇️下载
   - DOMAIN-SUFFIX,sourceforge.net,⬇️下载
+  - DOMAIN-SUFFIX,x.com,📱社交
+  - DOMAIN-SUFFIX,twitter.com,📱社交
+  - DOMAIN-SUFFIX,twimg.com,📱社交
+  - DOMAIN-SUFFIX,t.co,📱社交
+  - DOMAIN-SUFFIX,instagram.com,📱社交
+  - DOMAIN-SUFFIX,cdninstagram.com,📱社交
+  - DOMAIN-SUFFIX,facebook.com,📱社交
+  - DOMAIN-SUFFIX,fbcdn.net,📱社交
+  - DOMAIN-SUFFIX,threads.net,📱社交
+  - DOMAIN-SUFFIX,reddit.com,📱社交
+  - DOMAIN-SUFFIX,redd.it,📱社交
+  - DOMAIN-SUFFIX,discord.com,📱社交
+  - DOMAIN-SUFFIX,discordapp.com,📱社交
+  - DOMAIN-SUFFIX,tiktok.com,📱社交
   - MATCH,🚀 节点选择
