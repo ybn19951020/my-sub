@@ -69,6 +69,10 @@ proxy-groups:
       - 自购380G-约12月20日到期
     proxies:
       - 自动最快
+      - 🇭🇰香港
+      - 🇯🇵日本
+      - 🇸🇬新加坡
+      - 🇺🇸美国
       - ♻️ 自动选择
       - DIRECT
   - name: ♻️ 自动选择
@@ -162,6 +166,15 @@ proxy-groups:
     lazy: true
 
   - name: 📱社交
+    type: select
+    proxies:
+      - 🇭🇰香港
+      - 🇯🇵日本
+      - 🇸🇬新加坡
+      - 🇺🇸美国
+      - 自动最快
+
+  - name: 🇭🇰香港
     type: url-test
     use:
       - 实测存活148个-1217
@@ -173,6 +186,49 @@ proxy-groups:
     interval: 300
     tolerance: 50
     lazy: true
+    filter: '(?i)香港|HK|Hong ?Kong|🇭🇰'
+
+  - name: 🇯🇵日本
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+    filter: '(?i)日本|JP|Japan|Tokyo|Osaka|🇯🇵'
+
+  - name: 🇸🇬新加坡
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+    filter: '(?i)新加坡|狮城|SG|Singapore|🇸🇬'
+
+  - name: 🇺🇸美国
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+    filter: '(?i)美国|US|USA|America|Los Angeles|San Jose|🇺🇸'
 
 rules:
   - DOMAIN-SUFFIX,openai.com,🤖AI专用
