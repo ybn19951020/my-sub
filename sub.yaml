@@ -28,24 +28,6 @@ proxy-providers:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-  机场一930G-12月19日到期:
-    type: http
-    url: "https://xn--9kqs1ll79d.cc/api/v1/chuixue?token=58cbca1f504f2c2aa4dd4e50f723269a"
-    interval: 3600
-    path: ./providers/airport1.yaml
-    health-check:
-      enable: true
-      interval: 600
-      url: https://www.gstatic.com/generate_204
-  机场二997G-12月24日到期:
-    type: http
-    url: "https://f.bbydy.org/api/bby/client/subscribe?token=b0ebb5f672cc82260f17f838bbd3b11"
-    interval: 3600
-    path: ./providers/airport2.yaml
-    health-check:
-      enable: true
-      interval: 600
-      url: https://www.gstatic.com/generate_204
 
   实测存活148个-1217:
     type: http
@@ -83,8 +65,6 @@ proxy-groups:
       - 实测存活148个-1217
       - 防失联公益
       - yoyapai免费节点1216
-      - 机场一930G-12月19日到期
-      - 机场二997G-12月24日到期
       - 长期维护订阅-1218
       - 自购380G-约12月20日到期
     proxies:
@@ -96,8 +76,6 @@ proxy-groups:
       - 实测存活148个-1217
       - 防失联公益
       - yoyapai免费节点1216
-      - 机场一930G-12月19日到期
-      - 机场二997G-12月24日到期
       - 长期维护订阅-1218
       - 自购380G-约12月20日到期
     url: https://www.gstatic.com/generate_204
