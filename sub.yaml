@@ -177,8 +177,31 @@ proxy-groups:
     tolerance: 50
     lazy: true
 
+  - name: 🚀高速组
+    type: url-test
+    use:
+      - 实测存活148个-1217
+      - 防失联公益
+      - yoyapai免费节点1216
+      - 长期维护订阅-1218
+      - 自购380G-约12月20日到期
+      - 61国家宽-1219
+      - 60G专线-1219
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    lazy: true
+    filter: '(?i)(日本|JP|Japan|Tokyo|🇯🇵|美国|US|USA|🇺🇸|新加坡|SG|Singapore|🇸🇬|韩国|KR|Korea|Seoul|🇰🇷).*MB/s'
+    exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼'
+
   - name: 🤖GPT专用
     type: url-test
+    proxies:
+      - 🚀高速组
     use:
       - 实测存活148个-1217
       - 防失联公益
@@ -200,6 +223,8 @@ proxy-groups:
 
   - name: ✨Gemini专用
     type: url-test
+    proxies:
+      - 🚀高速组
     use:
       - 实测存活148个-1217
       - 防失联公益
@@ -221,6 +246,8 @@ proxy-groups:
 
   - name: 🤖AI专用
     type: url-test
+    proxies:
+      - 🚀高速组
     use:
       - 实测存活148个-1217
       - 防失联公益
@@ -242,6 +269,8 @@ proxy-groups:
 
   - name: 📺流媒体
     type: url-test
+    proxies:
+      - 🚀高速组
     use:
       - 实测存活148个-1217
       - 防失联公益
