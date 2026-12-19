@@ -476,4 +476,6 @@ rules:
   - DOMAIN-SUFFIX,discord.com,📱社交
   - DOMAIN-SUFFIX,discordapp.com,📱社交
   - DOMAIN-SUFFIX,tiktok.com,📱社交
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT
   - MATCH,🚀 节点选择

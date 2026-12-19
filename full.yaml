@@ -2984,7 +2984,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   type: vless
-  server: 104.19.156.176
+  server: 104.17.176.72
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3001,41 +3001,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
   type: vless
-  server: 104.17.127.211
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  type: vless
-  server: 104.17.53.28
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
-  type: vless
-  server: 104.17.213.188
+  server: 104.16.254.75
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3749,92 +3715,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   type: vless
-  server: 162.159.130.197
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS'
-  type: vless
-  server: 104.18.41.198
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
-  type: vless
-  server: 104.18.35.228
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
-  type: vless
-  server: 104.18.43.85
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
-  type: vless
-  server: 172.64.150.8
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  type: vless
-  server: 172.64.148.121
+  server: 104.18.80.160
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3851,7 +3732,126 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   type: vless
-  server: 2606:4700:3032::86b2:f392
+  server: 172.67.171.225
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
+  type: vless
+  server: 162.159.130.127
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS'
+  type: vless
+  server: 104.18.41.27
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
+  type: vless
+  server: 172.64.150.78
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
+  type: vless
+  server: 104.18.39.198
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
+  type: vless
+  server: 104.18.43.128
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
+  type: vless
+  server: 104.18.42.202
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 移动-DEL-443-WS-TLS'
+  type: vless
+  server: 2606:4700:90cb::5b4:5aab
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3868,7 +3868,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   type: vless
-  server: 2606:4700:9a9c::7623:ba
+  server: 2606:4700:90cc::7595:b7b9
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3885,7 +3885,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
   type: vless
-  server: 2606:4700:8dda::8d3e:7b75
+  server: 2606:4700:964e::1698:9452
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3900,9 +3900,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+- name: '[长期维护订阅12] 移动-CDG-443-WS-TLS'
   type: vless
-  server: 2606:4700:8ddb::cccb:8211
+  server: 2606:4700:8d93::2fb9:8520
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3917,9 +3917,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+- name: '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   type: vless
-  server: 2606:4700:839e::57dd:5bb7
+  server: 2606:4700:90c8::63bb:6a12
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3936,7 +3936,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   type: vless
-  server: 2606:4700:4403::169f:4456
+  server: 2a06:98c1:3100::68e6:5699
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3953,7 +3953,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   type: vless
-  server: 2606:4700:4401::ac3a:8405
+  server: 2606:4700:440c::4841:33dd
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3970,7 +3970,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   type: vless
-  server: 2606:4700:4700::8ed8:afd7
+  server: 2606:4700:4401::6b0:5e79
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3987,7 +3987,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
   type: vless
-  server: 2606:4700:4404::b194:d62
+  server: 2606:4700:4409::28d9:81a7
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4002,9 +4002,26 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
   type: vless
-  server: 2606:4700:8de6::91ad:e92a
+  server: 2606:4700:4407::32e1:c3d3
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
+  type: vless
+  server: 172.64.229.30
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4189,58 +4206,7 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
-  type: vless
-  server: 172.64.229.30
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS'
-  type: vless
-  server: 104.17.215.102
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-443-WS-TLS-2'
-  type: vless
-  server: 104.17.210.171
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-443-WS-TLS-3'
   type: vless
   server: 104.18.82.55
   port: 443
@@ -4257,9 +4223,43 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
+- name: '[长期维护订阅12] CMCC-443-WS-TLS-2'
+  type: vless
+  server: 104.17.110.70
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] CMCC-443-WS-TLS-3'
+  type: vless
+  server: 104.19.150.163
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-4'
   type: vless
-  server: 104.19.144.212
+  server: 104.16.246.132
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4276,7 +4276,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-5'
   type: vless
-  server: 104.17.100.185
+  server: 104.19.145.14
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4293,7 +4293,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-6'
   type: vless
-  server: 104.16.253.83
+  server: 104.17.219.208
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4308,9 +4308,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
+- name: '[长期维护订阅12] CT-443-WS-TLS'
   type: vless
-  server: 2606:4700:3036:ef:92f:be51:8695:9fc5
+  server: 162.159.152.205
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4325,9 +4325,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
+- name: '[长期维护订阅12] CT-443-WS-TLS-2'
   type: vless
-  server: 2606:4700:3036:0:a36a:4aa4:75d9:9f75
+  server: 162.159.153.212
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4342,9 +4342,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
+- name: '[长期维护订阅12] CT-443-WS-TLS-3'
   type: vless
-  server: 2606:4700:3036:6ed4:ff6e:712c:4953:87a5
+  server: 162.159.153.239
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4359,9 +4359,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
+- name: '[长期维护订阅12] CT-443-WS-TLS-4'
   type: vless
-  server: 2606:4700:3036:ef:db9e:ee41:a8df:d3b2
+  server: 162.159.152.11
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4376,9 +4376,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
+- name: '[长期维护订阅12] CT-443-WS-TLS-5'
   type: vless
-  server: 2606:4700:3036:6ed4:e1ed:36:8916:dace
+  server: 162.159.152.69
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4393,9 +4393,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
+- name: '[长期维护订阅12] CT-443-WS-TLS-6'
   type: vless
-  server: 2606:4700:3036:6ed4:e1ed:36:7204:2031
+  server: 162.159.153.156
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4410,9 +4410,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+- name: '[长期维护订阅12] CF_电信优选-443-WS-TLS'
   type: vless
-  server: 104.17.22.231
+  server: 172.66.0.172
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4427,9 +4427,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+- name: '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
   type: vless
-  server: 104.17.125.98
+  server: 172.66.0.118
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4444,9 +4444,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+- name: '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   type: vless
-  server: 104.16.240.177
+  server: 172.66.1.250
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -9802,8 +9802,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -9846,21 +9844,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -9871,22 +9872,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -10408,8 +10408,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -10452,21 +10450,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -10477,22 +10478,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -11015,8 +11015,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -11059,21 +11057,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -11084,22 +11085,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -12588,8 +12588,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -12632,21 +12630,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -12657,22 +12658,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -13195,8 +13195,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -13239,21 +13237,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -13264,22 +13265,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -13802,8 +13802,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -13846,21 +13844,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -13871,22 +13872,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -14409,8 +14409,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[长期维护订阅12] 原生地址-443-WS-TLS'
   - '[长期维护订阅12] CF-182682-443-WS-TLS'
   - '[长期维护订阅12] CF-090227三网-443-WS-TLS'
@@ -14453,21 +14451,24 @@ proxy-groups:
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
   - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+  - '[长期维护订阅12] 移动-DEL-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
-  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-10'
+  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
@@ -14478,22 +14479,21 @@ proxy-groups:
   - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
   - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
   - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
-  - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
-  - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
-  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS'
+  - '[长期维护订阅12] CT-443-WS-TLS-2'
+  - '[长期维护订阅12] CT-443-WS-TLS-3'
+  - '[长期维护订阅12] CT-443-WS-TLS-4'
+  - '[长期维护订阅12] CT-443-WS-TLS-5'
+  - '[长期维护订阅12] CT-443-WS-TLS-6'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -14831,8 +14831,6 @@ proxy-groups:
   - '[长期维护订阅12] iCook-香港-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   - '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
-  - '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   - '[61国家宽121] 香港-01【家宽】'
   - '[61国家宽121] 香港-03【家宽】'
   - '[61国家宽121] 香港-02【家宽】'
@@ -15249,4 +15247,6 @@ rules:
 - DOMAIN-SUFFIX,discord.com,📱社交
 - DOMAIN-SUFFIX,discordapp.com,📱社交
 - DOMAIN-SUFFIX,tiktok.com,📱社交
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT
 - MATCH,🚀 节点选择
