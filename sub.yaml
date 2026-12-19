@@ -86,16 +86,6 @@ proxy-providers:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-  虾佬家宽-1219:
-    type: http
-    url: "https://ai01.teleapi.top/sub-616cc5f635268456b430de3f75143d8275120f3d1d0b8b9e21257cd5f41b6950"
-    interval: 86400
-    path: ./providers/xialao-1219.yaml
-    health-check:
-      enable: true
-      interval: 600
-      url: https://www.gstatic.com/generate_204
-
   CF自建优选:
     type: http
     url: "https://raw.githubusercontent.com/ybn19951020/my-sub/main/cf.yaml"
@@ -118,7 +108,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     proxies:
       - 自动最快
@@ -142,7 +131,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: https://www.gstatic.com/generate_204
     interval: 300
@@ -159,7 +147,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -177,7 +164,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: https://chatgpt.com/
     interval: 120
@@ -197,7 +183,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: https://gemini.google.com/app
     interval: 120
@@ -217,7 +202,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -237,7 +221,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -255,7 +238,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -273,7 +255,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -291,7 +272,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -318,7 +298,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -337,7 +316,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -356,7 +334,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -375,7 +352,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - 虾佬家宽-1219
       - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
