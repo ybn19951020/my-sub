@@ -96,6 +96,16 @@ proxy-providers:
       interval: 600
       url: https://www.gstatic.com/generate_204
 
+  CF自建优选:
+    type: http
+    url: "https://raw.githubusercontent.com/ybn19951020/my-sub/main/cf.yaml"
+    interval: 86400
+    path: ./providers/cf.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -109,6 +119,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     proxies:
       - 自动最快
       - 🇭🇰香港
@@ -129,6 +140,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -145,6 +157,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -162,6 +175,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -179,6 +193,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -196,6 +211,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -213,6 +229,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -230,6 +247,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -256,6 +274,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -274,6 +293,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -292,6 +312,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -310,6 +331,7 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - 虾佬家宽-1219
+      - CF自建优选
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50

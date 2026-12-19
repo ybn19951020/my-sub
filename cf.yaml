@@ -1,0 +1,475 @@
+# CF Worker VLESS 优选订阅（bestCF优选域名/IP自动填入）
+# Worker域名(SNI/Host): cf-node.ykk1020.workers.dev  UUID: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+proxies:
+  - name: "CF优选-bestCF"
+    type: vless
+    server: bestcf.top
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-WeTest"
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-CMLiu"
+    type: vless
+    server: cf.090227.xyz
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-Shopify"
+    type: vless
+    server: www.shopify.com
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-VisaHK"
+    type: vless
+    server: www.visa.com.hk
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-VisaSG"
+    type: vless
+    server: www.visa.com.sg
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-VisaJP"
+    type: vless
+    server: www.visa.co.jp
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-iCookHK"
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-iCookTW"
+    type: vless
+    server: icook.tw
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-Sukka"
+    type: vless
+    server: skk.moe
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-Marisa"
+    type: vless
+    server: speed.marisalnc.com
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-CDN2020"
+    type: vless
+    server: cdn.2020111.xyz
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-CFCDN"
+    type: vless
+    server: cfip.cfcdn.vip
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-877771"
+    type: vless
+    server: cf.877771.xyz
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-电信优选"
+    type: vless
+    server: ctcc.cloudflare.seeck.cn
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-移动优选"
+    type: vless
+    server: cmcc.cloudflare.seeck.cn
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选-联通优选"
+    type: vless
+    server: cucc.cloudflare.seeck.cn
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-HK-45.221.115.182"
+    type: vless
+    server: 45.221.115.182
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-SG-163.61.44.174"
+    type: vless
+    server: 163.61.44.174
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-SG-206.189.38.220"
+    type: vless
+    server: 206.189.38.220
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-JP-206.237.120.25"
+    type: vless
+    server: 206.237.120.25
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-JP-158.51.109.92"
+    type: vless
+    server: 158.51.109.92
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-TW-34.81.27.246"
+    type: vless
+    server: 34.81.27.246
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-KR-115.1.222.80"
+    type: vless
+    server: 115.1.222.80
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-US-216.167.118.237"
+    type: vless
+    server: 216.167.118.237
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-US-192.220.64.171"
+    type: vless
+    server: 192.220.64.171
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-移动/联通-198.41.209.161"
+    type: vless
+    server: 198.41.209.161
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-移动/联通-198.41.208.81"
+    type: vless
+    server: 198.41.208.81
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-电信-104.17.164.198"
+    type: vless
+    server: 104.17.164.198
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-电信-104.17.136.202"
+    type: vless
+    server: 104.17.136.202
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+  - name: "CF优选IP-电信-104.18.164.253"
+    type: vless
+    server: 104.18.164.253
+    port: 443
+    uuid: 9747d805-d4f9-46d6-b0c2-3d8b98815cee
+    network: ws
+    tls: true
+    udp: false
+    sni: cf-node.ykk1020.workers.dev
+    client-fingerprint: chrome
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: cf-node.ykk1020.workers.dev
+proxy-groups:
+  - name: "⚡CF优选自动最快"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "CF优选-bestCF"
+      - "CF优选-WeTest"
+      - "CF优选-CMLiu"
+      - "CF优选-Shopify"
+      - "CF优选-VisaHK"
+      - "CF优选-VisaSG"
+      - "CF优选-VisaJP"
+      - "CF优选-iCookHK"
+      - "CF优选-iCookTW"
+      - "CF优选-Sukka"
+      - "CF优选-Marisa"
+      - "CF优选-CDN2020"
+      - "CF优选-CFCDN"
+      - "CF优选-877771"
+      - "CF优选-电信优选"
+      - "CF优选-移动优选"
+      - "CF优选-联通优选"
+      - "CF优选IP-HK-45.221.115.182"
+      - "CF优选IP-SG-163.61.44.174"
+      - "CF优选IP-SG-206.189.38.220"
+      - "CF优选IP-JP-206.237.120.25"
+      - "CF优选IP-JP-158.51.109.92"
+      - "CF优选IP-TW-34.81.27.246"
+      - "CF优选IP-KR-115.1.222.80"
+      - "CF优选IP-US-216.167.118.237"
+      - "CF优选IP-US-192.220.64.171"
+      - "CF优选IP-移动/联通-198.41.209.161"
+      - "CF优选IP-移动/联通-198.41.208.81"
+      - "CF优选IP-电信-104.17.164.198"
+      - "CF优选IP-电信-104.17.136.202"
+      - "CF优选IP-电信-104.18.164.253"
