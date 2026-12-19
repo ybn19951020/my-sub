@@ -384,14 +384,20 @@ proxy-groups:
     filter: '(?i)美国|US|USA|America|Los Angeles|San Jose|🇺🇸'
 
 rules:
+  - DOMAIN-KEYWORD,gemini,✨Gemini专用
+  - DOMAIN-KEYWORD,generativelanguage,✨Gemini专用
+  - DOMAIN-KEYWORD,makersuite,✨Gemini专用
+  - DOMAIN-SUFFIX,ai.google.dev,✨Gemini专用
+  - DOMAIN-SUFFIX,gemini.google.com,✨Gemini专用
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,✨Gemini专用
+  - DOMAIN-SUFFIX,aistudio.google.com,✨Gemini专用
+  - DOMAIN-SUFFIX,makersuite.google.com,✨Gemini专用
+  - DOMAIN-SUFFIX,bard.google.com,✨Gemini专用
+  - DOMAIN-SUFFIX,aiplatform.googleapis.com,✨Gemini专用
   - DOMAIN-SUFFIX,openai.com,🤖GPT专用
   - DOMAIN-SUFFIX,chatgpt.com,🤖GPT专用
   - DOMAIN-SUFFIX,oaistatic.com,🤖GPT专用
   - DOMAIN-SUFFIX,oaiusercontent.com,🤖GPT专用
-  - DOMAIN-SUFFIX,gemini.google.com,✨Gemini专用
-  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,✨Gemini专用
-  - DOMAIN-SUFFIX,aistudio.google.com,✨Gemini专用
-  - DOMAIN-SUFFIX,bard.google.com,✨Gemini专用
   - DOMAIN-SUFFIX,anthropic.com,🤖AI专用
   - DOMAIN-SUFFIX,claude.ai,🤖AI专用
   - DOMAIN-SUFFIX,claude.com,🤖AI专用
