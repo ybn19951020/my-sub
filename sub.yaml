@@ -360,6 +360,10 @@ proxy-groups:
     filter: '(?i)美国|US|USA|America|Los Angeles|San Jose|🇺🇸'
 
 rules:
+  - DOMAIN-KEYWORD,antigravity,✨Gemini专用
+  - DOMAIN-SUFFIX,antigravity.google,✨Gemini专用
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,✨Gemini专用
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,✨Gemini专用
   - DOMAIN-KEYWORD,gemini,✨Gemini专用
   - DOMAIN-KEYWORD,generativelanguage,✨Gemini专用
   - DOMAIN-KEYWORD,makersuite,✨Gemini专用
