@@ -5,24 +5,29 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '[防失联公益] JP-Tokyo-13610423-uugg'
+- name: '[防失联公益] JP-Tokyo-1361044-uufl'
   type: socks5
-  server: 101.36.104.239
+  server: 101.36.104.46
   port: 10808
-- name: '[防失联公益] US-Phoenix-91539318-uamc'
-  type: http
-  server: 129.153.93.183
-  port: 443
-  username: 'null'
-  password: 'null'
+- name: '[防失联公益] US-Chicago-h-39705-ffam'
+  type: vless
+  server: 40.27.216.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  sni: 129.153.93.183
+  servername: cloudflare.com
   skip-cert-verify: true
-- name: '[防失联公益] SG-Singapore-4261387-uaup'
-  type: http
-  server: 154.26.138.75
-  port: 443
-  tls: true
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[防失联公益] SG-Singapore-h-761453-upgf'
+  type: anytls
+  server: taiji.lol
+  port: 34675
+  password: f96cbf56-d2fa-4524-b51b-9fe3685ad319
+  udp: true
   skip-cert-verify: true
 - name: '[防失联公益] KR-Suwon-11694611-upcl'
   type: socks5
@@ -30,26 +35,36 @@ proxies:
   port: 1090
   username: T2clM0QlM0Q6
   password: T2clM0QlM0Q6
-- name: '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  type: http
-  server: 151.242.183.28
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: '[防失联公益] TW-Yuanlin-h-22411418-uafd'
+- name: '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  type: socks5
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+- name: '[防失联公益] TW-Taichung-h-12218012-uafl'
   type: anytls
-  server: er8u54dh.df6h451rh.xin
+  server: rtifgjdr.df6h451rh.xin
   port: 443
   password: 2902c46c8493
   udp: true
-  sni: px.ads.linkedin.com
+  sni: rtifgjdr.df6h451rh.xin
   skip-cert-verify: true
-- name: '[防失联公益] US-San Jose-82214-uadp'
-  type: http
-  server: 137.175.22.88
-  port: 443
+- name: '[防失联公益] JP-Tokyo-13610423-uugg'
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+- name: '[防失联公益] US-Dallas-h-83793-fpaf'
+  type: vless
+  server: 173.232.182.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  skip-cert-verify: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - name: '[防失联公益] SG-Singapore-80225-uuld'
   type: socks5
   server: 66.80.2.252
@@ -62,9 +77,62 @@ proxies:
   port: 1090
   username: Og%3D%3D
   password: Og%3D%3D
-- name: '[防失联公益] ES-Valencia-h-31781159-fppj'
+- name: '[防失联公益] HK-Hong Kong-62044-upfl'
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+- name: '[防失联公益] TW-Taipei-h-23110324-fjup'
+  type: http
+  server: tw4-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: tw4-cdn-route.couldflare-cdn.com
+- name: '[防失联公益] US-Dallas-h-83799-fflj'
   type: vless
-  server: 93.177.115.97
+  server: 173.232.182.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  type: vless
+  server: 82.153.62.170
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[防失联公益] US-Dallas-h-8379-ffmm'
+  type: vless
+  server: 173.232.182.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  skip-cert-verify: true
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[防失联公益] ES-Madrid-h-3178311-fppc'
+  type: vless
+  server: 151.247.78.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
@@ -74,139 +142,140 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '[防失联公益] US-Chicago-21918711-uagl'
-  type: http
-  server: 162.191.87.112
-  port: 8443
-  tls: true
-  sni: 162.191.87.112
-  skip-cert-verify: true
-- name: '[防失联公益] CA-Toronto-h-8123321-upaf'
-  type: ss
-  server: 178.93.212.216
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[防失联公益] US-Los Angeles-81993521-ufac'
-  type: http
-  server: 138.199.35.213
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: '[防失联公益] IT-Milan-1741183-ufpj'
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[防失联公益] US-San Jose-82214-fulm'
-  type: http
-  server: 137.175.22.41
+- name: '[防失联公益] US-Los Angeles-6241106-fjuu'
+  type: trojan
+  server: 186.241.106.5
   port: 443
-  tls: true
-  sni: 137.175.22.41
-  skip-cert-verify: true
-- name: '[防失联公益] NL-Haarlem-15922519-ufjf'
-  type: http
-  server: 51.159.225.196
-  port: 23856
-  username: 'null'
-  password: 'null'
+  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
   tls: true
   skip-cert-verify: true
-- name: '[防失联公益] US-Los Angeles-81993520-uacj'
-  type: http
-  server: 138.199.35.209
-  port: 9002
-  username: 'null'
-  password: None
+- name: '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  type: vless
+  server: 64.204.147.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  sni: 138.199.35.209
+  servername: cloudflare.com
   skip-cert-verify: true
-- name: '[防失联公益] CA-Toronto-84415712-uuuf'
-  type: http
-  server: 198.44.157.27
-  port: 9443
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[防失联公益] US-Dallas-h-83794-ffau'
+  type: vmess
+  server: 173.232.182.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  skip-cert-verify: true
-- name: '[防失联公益] US-Los Angeles-81993521-fulf'
-  type: http
-  server: 138.199.35.211
-  port: 9002
-  username: 'null'
-  password: None
+  servername: xmfhlpy.com
+- name: '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  type: vmess
+  server: 64.204.147.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  sni: 138.199.35.211
-  skip-cert-verify: true
-- name: '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  type: http
-  server: fireside.bringyour.com
-  port: 7167
-  username: 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG
-  password: x
+  servername: xmfhlpy.com
+- name: '[防失联公益] US-Dallas-h-837914-ffac'
+  type: vmess
+  server: 173.232.182.152
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  skip-cert-verify: true
-- name: '[防失联公益] US-San Jose-62352026-uadm'
-  type: http
-  server: crisp.bringyour.com
-  port: 7149
-  username: 06H2QRONEF91V1UE7B162JINOBRGO6LH65Q227CNMIQMGBB5J0G6PSC5SO
-  password: x
+  servername: xmfhlpy.com
+- name: '[防失联公益] GB-London-h-5122131-ffdd'
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[防失联公益] US-Denver-11504-fpul'
+  type: vmess
+  server: 76.9.109.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  sni: crisp.bringyour.com
+  servername: xmfhlpy.com
 - name: '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
   type: socks5
   server: 221.133.22.51
   port: 62000
   username: KUs4xRXd
   password: 480w0Yy4
-- name: '[防失联公益] US-San Jose-82214-ualu'
-  type: http
-  server: fan.365747.xyz
-  port: 443
+- name: '[防失联公益] US-Dallas-h-83799-ffaf'
+  type: vmess
+  server: 173.232.182.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  sni: fan.365747.xyz
-  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: '[防失联公益] TH-Bangkok-844920-uudg'
   type: socks5
   server: 87.84.49.206
   port: 62000
   username: ks878449260d
   password: YlRoWvE0dL_cUqS94wPeKnA4
-- name: '[防失联公益] US-Los Angeles-81993520-fucf'
-  type: http
-  server: 138.199.35.206
-  port: 9002
-  username: 'null'
-  password: 'null'
-  tls: true
-  sni: 138.199.35.206
+- name: '[防失联公益] US-Denver-11502-ffdc'
+  type: ss
+  server: 76.9.109.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[防失联公益] US-Chicago-4120617-uapp'
+  type: anytls
+  server: taiji.lol
+  port: 27456
+  password: f96cbf56-d2fa-4524-b51b-9fe3685ad319
+  udp: true
   skip-cert-verify: true
-- name: '[防失联公益] US-San Jose-82214-fujf'
+- name: '[防失联公益] US-Miami-23315919-uapa'
   type: http
-  server: 137.175.22.89
+  server: 84.233.159.193
   port: 443
   tls: true
-  sni: 137.175.22.89
   skip-cert-verify: true
-- name: '[防失联公益] US-Los Angeles-81993520-fula'
+- name: '[防失联公益] US-Los Angeles-28193-uagd'
   type: http
-  server: 138.199.35.208
-  port: 9002
-  username: 'null'
-  password: 'null'
+  server: 38.28.193.39
+  port: 443
   tls: true
-  sni: 138.199.35.208
+  sni: 38.28.193.39
   skip-cert-verify: true
-- name: '[防失联公益] US-Los Angeles-81993520-uudu'
+- name: '[防失联公益] US-Dallas-1331761-uacc'
   type: http
-  server: 138.199.35.207
-  port: 9002
-  username: 'null'
-  password: 'null'
+  server: 23.133.176.14
+  port: 443
   tls: true
+  sni: 23.133.176.14
+  skip-cert-verify: true
+- name: '[防失联公益] US-New York-1611928-fjlp'
+  type: http
+  server: 23.161.192.81
+  port: 9443
+  tls: true
+  skip-cert-verify: true
+- name: '[防失联公益] US-New York-9882113-fplp'
+  type: http
+  server: 149.88.21.129
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: '[防失联公益] US-Los Angeles-81993519-uapg'
+  type: http
+  server: 138.199.35.195
+  port: 9002
+  tls: true
+  sni: 138.199.35.195
   skip-cert-verify: true
 - type: vless
   name: '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
@@ -451,16 +520,6 @@ proxies:
     path: /pyip=Telegram-WangCai2🇨🇳
     headers:
       Host: twilight-poetry-2bfe.218-699.workers.dev
-- type: anytls
-  name: '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
-  password: 2902c46c8493
-  udp: true
-  tls: true
-  servername: docs.microsoft.com
-  sni: docs.microsoft.com
-  skip-cert-verify: false
 - type: vless
   name: '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   server: 155.248.168.35
@@ -2925,7 +2984,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-HKG-443-WS-TLS'
   type: vless
-  server: 104.17.221.241
+  server: 104.19.156.176
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -2942,7 +3001,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-HKG-443-WS-TLS-2'
   type: vless
-  server: 172.64.157.173
+  server: 104.17.127.211
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -2959,7 +3018,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-HKG-443-WS-TLS-3'
   type: vless
-  server: 104.17.107.13
+  server: 104.17.53.28
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -2976,7 +3035,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-HKG-443-WS-TLS-4'
   type: vless
-  server: 104.17.147.120
+  server: 104.17.213.188
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3688,9 +3747,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+- name: '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   type: vless
-  server: 104.26.10.89
+  server: 162.159.130.197
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3707,7 +3766,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   type: vless
-  server: 104.18.42.72
+  server: 104.18.41.198
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3724,7 +3783,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   type: vless
-  server: 104.18.39.44
+  server: 104.18.35.228
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3741,7 +3800,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   type: vless
-  server: 104.18.46.74
+  server: 104.18.43.85
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3758,7 +3817,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   type: vless
-  server: 104.18.43.168
+  server: 172.64.150.8
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3775,7 +3834,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
   type: vless
-  server: 172.64.152.204
+  server: 172.64.148.121
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3790,43 +3849,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-BOM-443-WS-TLS'
+- name: '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   type: vless
-  server: 2606:4700:8ca1::dfac:59e1
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  type: vless
-  server: 2606:4700:83bb::7a6f:3e28
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
-  type: vless
-  server: 2606:4700:8ca3::f87c:f8ff
+  server: 2606:4700:3032::86b2:f392
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3843,7 +3868,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] 移动-FRA-443-WS-TLS'
   type: vless
-  server: 2606:4700:8de6::23a3:b7e4
+  server: 2606:4700:9a9c::7623:ba
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3858,9 +3883,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 移动-CDG-443-WS-TLS'
+- name: '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
   type: vless
-  server: 2606:4700:91bd::57f2:8025
+  server: 2606:4700:8dda::8d3e:7b75
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3875,9 +3900,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
+- name: '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
   type: vless
-  server: 104.21.228.118
+  server: 2606:4700:8ddb::cccb:8211
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3892,9 +3917,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
+- name: '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
   type: vless
-  server: 104.18.1.232
+  server: 2606:4700:839e::57dd:5bb7
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3909,9 +3934,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
   type: vless
-  server: 104.18.177.16
+  server: 2606:4700:4403::169f:4456
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3926,9 +3951,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
   type: vless
-  server: 104.21.23.53
+  server: 2606:4700:4401::ac3a:8405
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3943,9 +3968,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
   type: vless
-  server: 104.17.235.189
+  server: 2606:4700:4700::8ed8:afd7
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3960,9 +3985,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
+- name: '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
   type: vless
-  server: 104.18.82.96
+  server: 2606:4700:4404::b194:d62
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3977,9 +4002,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
+- name: '[长期维护订阅12] 电信-FRA-443-WS-TLS'
   type: vless
-  server: 104.18.8.188
+  server: 2606:4700:8de6::91ad:e92a
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -3994,9 +4019,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
+- name: '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
   type: vless
-  server: 104.17.185.25
+  server: 104.16.244.34
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4011,9 +4036,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
+- name: '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
   type: vless
-  server: 162.159.132.42
+  server: 104.16.153.16
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4028,9 +4053,128 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+- name: '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
   type: vless
-  server: 172.67.69.238
+  server: 104.20.63.210
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  type: vless
+  server: 172.64.147.86
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  type: vless
+  server: 104.16.253.204
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  type: vless
+  server: 172.67.73.110
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  type: vless
+  server: 104.21.24.9
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  type: vless
+  server: 104.17.187.119
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  type: vless
+  server: 104.17.117.238
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
+  type: vless
+  server: 104.24.196.151
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4064,7 +4208,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS'
   type: vless
-  server: 104.18.85.29
+  server: 104.17.215.102
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4081,7 +4225,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-2'
   type: vless
-  server: 104.17.223.37
+  server: 104.17.210.171
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4098,7 +4242,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-3'
   type: vless
-  server: 104.18.83.92
+  server: 104.18.82.55
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4115,7 +4259,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-4'
   type: vless
-  server: 104.16.253.83
+  server: 104.19.144.212
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4132,7 +4276,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-5'
   type: vless
-  server: 104.19.144.212
+  server: 104.17.100.185
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4149,109 +4293,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-443-WS-TLS-6'
   type: vless
-  server: 104.16.249.174
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CT-443-WS-TLS'
-  type: vless
-  server: 162.159.152.53
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CT-443-WS-TLS-2'
-  type: vless
-  server: 162.159.152.225
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CT-443-WS-TLS-3'
-  type: vless
-  server: 162.159.153.217
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CT-443-WS-TLS-4'
-  type: vless
-  server: 162.159.152.31
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CT-443-WS-TLS-5'
-  type: vless
-  server: 162.159.152.205
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  servername: x.jimobenpao.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CT-443-WS-TLS-6'
-  type: vless
-  server: 162.159.153.212
+  server: 104.16.253.83
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4268,7 +4310,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   type: vless
-  server: 2606:4700:3036:0:a36a:4aa4:75d9:9f75
+  server: 2606:4700:3036:ef:92f:be51:8695:9fc5
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4285,7 +4327,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   type: vless
-  server: 2606:4700:3036:6ed4:e1ed:36:7204:2031
+  server: 2606:4700:3036:0:a36a:4aa4:75d9:9f75
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4302,7 +4344,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   type: vless
-  server: 2606:4700:3036:6ed4:260:e367:c3d4:d3bb
+  server: 2606:4700:3036:6ed4:ff6e:712c:4953:87a5
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4319,7 +4361,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   type: vless
-  server: 2606:4700:3036:ef:3f32:9601:b705:e94b
+  server: 2606:4700:3036:ef:db9e:ee41:a8df:d3b2
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4336,7 +4378,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   type: vless
-  server: 2606:4700:3036:6ed4:e1ed:ae00:3c36:e683
+  server: 2606:4700:3036:6ed4:e1ed:36:8916:dace
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4353,7 +4395,7 @@ proxies:
       Host: x.jimobenpao.com
 - name: '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
   type: vless
-  server: 2606:4700:3036:0:a36a:3160:b566:8741
+  server: 2606:4700:3036:6ed4:e1ed:36:7204:2031
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4368,9 +4410,9 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CF_电信优选-443-WS-TLS'
+- name: '[长期维护订阅12] CF_移动优选-443-WS-TLS'
   type: vless
-  server: 172.66.0.172
+  server: 104.17.22.231
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4385,9 +4427,26 @@ proxies:
     path: /
     headers:
       Host: x.jimobenpao.com
-- name: '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+- name: '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
   type: vless
-  server: 172.66.0.118
+  server: 104.17.125.98
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  servername: x.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: x.jimobenpao.com
+- name: '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
+  type: vless
+  server: 104.16.240.177
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -4610,13 +4669,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: '[61国家宽121] 台湾-04【家宽】'
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
 - type: vmess
   name: '[61国家宽121] 美国-20【家宽】'
   server: 185.204.92.6
@@ -4756,16 +4808,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
-  port: 1270
-  server: 64.204.147.107
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: '[61国家宽121] 美国-02【家宽】'
   type: http
   server: 50.210.166.34
@@ -4952,6 +4994,15 @@ proxies:
   type: socks5
   server: 184.181.217.210
   port: 4145
+- type: ss
+  skip-cert-verify: false
+  udp: true
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
+  tls: false
 - name: '[61国家宽121] 美国-07【家宽】'
   type: socks5
   server: 184.181.217.220
@@ -7440,6 +7491,14 @@ proxies:
   sni: atlhk2.jueduibupao.top
   type: anytls
   name: '[实测池lemon] 香港 6-10MB/s 9221c1'
+- server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  name: '[实测池lemon] 台湾 10+MB/s 9e668f'
 - type: socks5
   server: 103.248.150.166
   port: 42000
@@ -7763,21 +7822,6 @@ proxies:
     public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
     short-id: e8295d03424ff37a
   name: '[实测池lemon] 爱沙尼亚 1-3MB/s 967559'
-- type: vless
-  server: 173.232.182.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  name: '[实测池lemon] 美国 1-3MB/s b05663'
 - server: 109.66.98.89
   port: 443
   type: vless
@@ -7928,18 +7972,6 @@ proxies:
     public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
     short-id: a0b179dd8354b7b2
   name: '[实测池lemon] 波兰 1-3MB/s fc785d'
-- type: vmess
-  server: 173.232.182.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  name: '[实测池lemon] 美国 1-3MB/s b0a7b1'
 - type: vless
   server: 151.247.88.16
   port: 52014
@@ -9538,34 +9570,40 @@ proxy-groups:
   - 🇺🇸美国
   - ♻️ 自动选择
   - DIRECT
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -9583,7 +9621,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -9808,27 +9845,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -9836,20 +9878,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -9871,7 +9908,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -9886,7 +9922,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -9910,6 +9945,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -10120,6 +10156,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -10133,45 +10170,46 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -10189,7 +10227,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -10414,27 +10451,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -10442,20 +10484,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -10477,7 +10514,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -10492,7 +10528,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -10516,6 +10551,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -10726,6 +10762,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -10739,11 +10776,6 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10751,34 +10783,40 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -10796,7 +10834,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -11021,27 +11058,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -11049,20 +11091,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -11084,7 +11121,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -11099,7 +11135,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -11123,6 +11158,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -11333,6 +11369,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -11346,11 +11383,6 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: 🤖GPT专用
   type: url-test
   url: https://chatgpt.com/
@@ -11358,24 +11390,29 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] US-San Jose-62352026-uadm'
-  - '[防失联公益] US-San Jose-82214-ualu'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] US-Denver-11504-fpul'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -11592,10 +11629,8 @@ proxy-groups:
   - '[实测池lemon] 新加坡 1-3MB/s e6fd57'
   - '[实测池lemon] 美国 <1MB/s 31fa22'
   - '[实测池lemon] 新加坡 1-3MB/s 0b994a'
-  - '[实测池lemon] 美国 1-3MB/s b05663'
   - '[实测池lemon] 美国 1-3MB/s 8303a4'
   - '[实测池lemon] 美国 1-3MB/s 5f3ff9'
-  - '[实测池lemon] 美国 1-3MB/s b0a7b1'
   - '[实测池lemon] 美国 1-3MB/s ca3364'
   - '[实测池lemon] 美国 1-3MB/s dd22cf'
   - '[实测池lemon] 美国 1-3MB/s b34f5e'
@@ -11677,24 +11712,29 @@ proxy-groups:
   tolerance: 50
   lazy: false
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] US-San Jose-62352026-uadm'
-  - '[防失联公益] US-San Jose-82214-ualu'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] US-Denver-11504-fpul'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -11911,10 +11951,8 @@ proxy-groups:
   - '[实测池lemon] 新加坡 1-3MB/s e6fd57'
   - '[实测池lemon] 美国 <1MB/s 31fa22'
   - '[实测池lemon] 新加坡 1-3MB/s 0b994a'
-  - '[实测池lemon] 美国 1-3MB/s b05663'
   - '[实测池lemon] 美国 1-3MB/s 8303a4'
   - '[实测池lemon] 美国 1-3MB/s 5f3ff9'
-  - '[实测池lemon] 美国 1-3MB/s b0a7b1'
   - '[实测池lemon] 美国 1-3MB/s ca3364'
   - '[实测池lemon] 美国 1-3MB/s dd22cf'
   - '[实测池lemon] 美国 1-3MB/s b34f5e'
@@ -11996,24 +12034,29 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] US-San Jose-62352026-uadm'
-  - '[防失联公益] US-San Jose-82214-ualu'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] US-Denver-11504-fpul'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -12230,10 +12273,8 @@ proxy-groups:
   - '[实测池lemon] 新加坡 1-3MB/s e6fd57'
   - '[实测池lemon] 美国 <1MB/s 31fa22'
   - '[实测池lemon] 新加坡 1-3MB/s 0b994a'
-  - '[实测池lemon] 美国 1-3MB/s b05663'
   - '[实测池lemon] 美国 1-3MB/s 8303a4'
   - '[实测池lemon] 美国 1-3MB/s 5f3ff9'
-  - '[实测池lemon] 美国 1-3MB/s b0a7b1'
   - '[实测池lemon] 美国 1-3MB/s ca3364'
   - '[实测池lemon] 美国 1-3MB/s dd22cf'
   - '[实测池lemon] 美国 1-3MB/s b34f5e'
@@ -12315,34 +12356,40 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -12360,7 +12407,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -12585,27 +12631,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -12613,20 +12664,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -12648,7 +12694,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -12663,7 +12708,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -12687,6 +12731,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -12897,6 +12942,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -12910,11 +12956,6 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -12922,34 +12963,40 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -12967,7 +13014,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -13192,27 +13238,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -13220,20 +13271,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -13255,7 +13301,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -13270,7 +13315,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -13294,6 +13338,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -13504,6 +13549,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -13517,11 +13563,6 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -13529,34 +13570,40 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -13574,7 +13621,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -13799,27 +13845,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -13827,20 +13878,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -13862,7 +13908,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -13877,7 +13922,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -13901,6 +13945,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -14111,6 +14156,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -14124,11 +14170,6 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14136,34 +14177,40 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] JP-Tokyo-13610423-uugg'
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] KR-Suwon-11694611-upcl'
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
-  - '[防失联公益] TW-Yuanlin-h-22411418-uafd'
-  - '[防失联公益] US-San Jose-82214-uadp'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] TW-Taichung-h-12218012-uafl'
+  - '[防失联公益] JP-Tokyo-13610423-uugg'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[防失联公益] KR-Suwon-11694611-udum'
-  - '[防失联公益] ES-Valencia-h-31781159-fppj'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] CA-Toronto-h-8123321-upaf'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] IT-Milan-1741183-ufpj'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] NL-Haarlem-15922519-ufjf'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] CA-Toronto-84415712-uuuf'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] SE-Stockholm-h-832424-ffpg'
-  - '[防失联公益] US-San Jose-62352026-uadm'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
+  - '[防失联公益] TW-Taipei-h-23110324-fjup'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] DE-Frankfurt am Main-h-12471016-ffca'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] ES-Madrid-h-3178311-fppc'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] DE-Frankfurt am Main-2042126-ffcc'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] DE-Frankfurt am Main-h-20421210-ujlp'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] GB-London-h-5122131-ffdd'
+  - '[防失联公益] US-Denver-11504-fpul'
   - '[防失联公益] VN-Quận Bốn-h-1133225-uudj'
-  - '[防失联公益] US-San Jose-82214-ualu'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
   - '[防失联公益] TH-Bangkok-844920-uudg'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
@@ -14181,7 +14228,6 @@ proxy-groups:
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (3)'
   - '[yoyapai免] 🇰🇷KR韩国'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
-  - '[yoyapai免] 🇹🇼TW台湾丨yoyapai.com (2)'
   - '[yoyapai免] 🇯🇵JP日本丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (4)'
   - '[yoyapai免] 🇸🇬 SG新加坡'
@@ -14406,27 +14452,32 @@ proxy-groups:
   - '[长期维护订阅12] Upwork-443-WS-TLS'
   - '[长期维护订阅12] Fiverr-443-WS-TLS'
   - '[长期维护订阅12] Gov-UA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
+  - '[长期维护订阅12] 移动-LHR-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-2'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-3'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-4'
   - '[长期维护订阅12] 电信-SIN-443-WS-TLS-5'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS'
-  - '[长期维护订阅12] 移动-MAA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-BOM-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-SEA-443-WS-TLS'
   - '[长期维护订阅12] 移动-FRA-443-WS-TLS'
-  - '[长期维护订阅12] 移动-CDG-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.228.118-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.1.232-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.177.16-443-WS-TLS'
-  - '[长期维护订阅12] 104.21.23.53-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.235.189-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.82.96-443-WS-TLS'
-  - '[长期维护订阅12] 104.18.8.188-443-WS-TLS'
-  - '[长期维护订阅12] 104.17.185.25-443-WS-TLS'
-  - '[长期维护订阅12] 162.159.132.42-443-WS-TLS'
-  - '[长期维护订阅12] 172.67.69.238-443-WS-TLS'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-2'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-3'
+  - '[长期维护订阅12] 移动-FRA-443-WS-TLS-4'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-6'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-7'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-8'
+  - '[长期维护订阅12] 电信-SIN-443-WS-TLS-9'
+  - '[长期维护订阅12] 电信-FRA-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.244.34-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.153.16-443-WS-TLS'
+  - '[长期维护订阅12] 104.20.63.210-443-WS-TLS'
+  - '[长期维护订阅12] 172.64.147.86-443-WS-TLS'
+  - '[长期维护订阅12] 104.16.253.204-443-WS-TLS'
+  - '[长期维护订阅12] 172.67.73.110-443-WS-TLS'
+  - '[长期维护订阅12] 104.21.24.9-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.187.119-443-WS-TLS'
+  - '[长期维护订阅12] 104.17.117.238-443-WS-TLS'
+  - '[长期维护订阅12] 104.24.196.151-443-WS-TLS'
   - '[长期维护订阅12] CF-31.98MB/s-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS'
   - '[长期维护订阅12] CMCC-443-WS-TLS-2'
@@ -14434,20 +14485,15 @@ proxy-groups:
   - '[长期维护订阅12] CMCC-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-443-WS-TLS-6'
-  - '[长期维护订阅12] CT-443-WS-TLS'
-  - '[长期维护订阅12] CT-443-WS-TLS-2'
-  - '[长期维护订阅12] CT-443-WS-TLS-3'
-  - '[长期维护订阅12] CT-443-WS-TLS-4'
-  - '[长期维护订阅12] CT-443-WS-TLS-5'
-  - '[长期维护订阅12] CT-443-WS-TLS-6'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-2'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-3'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-4'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-5'
   - '[长期维护订阅12] CMCC-IPV6-443-WS-TLS-6'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS'
-  - '[长期维护订阅12] CF_电信优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-2'
+  - '[长期维护订阅12] CF_移动优选-443-WS-TLS-3'
   - '[61国家宽121] 日本-25【家宽】'
   - '[61国家宽121] 美国-21【家宽】'
   - '[61国家宽121] 新加坡-01【家宽】'
@@ -14469,7 +14515,6 @@ proxy-groups:
   - '[61国家宽121] 美国-13【家宽】'
   - '[61国家宽121] 台湾-02【家宽】'
   - '[61国家宽121] 美国-19【家宽】'
-  - '[61国家宽121] 台湾-04【家宽】'
   - '[61国家宽121] 美国-20【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] vless-2177811278'
   - '[61国家宽121] 美国-22【家宽】'
@@ -14484,7 +14529,6 @@ proxy-groups:
   - '[61国家宽121] 美国-17【家宽】'
   - '[61国家宽121] 🆓公益-🇨🇦 加拿大 | CAN 3'
   - '[61国家宽121] 美国-18【家宽】'
-  - '[61国家宽121] 🆓公益-🇩🇪 德国 | DEU'
   - '[61国家宽121] 美国-02【家宽】'
   - '[61国家宽121] 🆓wzm-[375ms] C🟠🇨🇦hos[🤖💬🔮🧩]_dokn'
   - '[61国家宽121] 美国-03【家宽】'
@@ -14508,6 +14552,7 @@ proxy-groups:
   - '[61国家宽121] 美国-04【家宽】'
   - '[61国家宽121] 🇮🇹 045  | ⬇️ 1KB/s'
   - '[61国家宽121] 美国-05【家宽】'
+  - '[61国家宽121] 🇮🇹 054  | ⬇️ 3MB/s'
   - '[61国家宽121] 美国-07【家宽】'
   - '[61国家宽121] 🇮🇹 060  | ⬇️ 413KB/s'
   - '[61国家宽121] 美国-08【家宽】'
@@ -14718,6 +14763,7 @@ proxy-groups:
   - '[实测池lemon] 新加坡 3-6MB/s 4b5fec'
   - '[实测池lemon] 韩国 3-6MB/s eab828'
   - '[实测池lemon] 香港 6-10MB/s 9221c1'
+  - '[实测池lemon] 台湾 10+MB/s 9e668f'
   - '[实测池lemon] 日本 1-3MB/s 2e9ac4'
   - '[实测池lemon] 美国 1-3MB/s 14eeaa'
   - '[实测池lemon] 香港 1-3MB/s 9deaae'
@@ -14731,11 +14777,6 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[实测池lemon] 新加坡 1-3MB/s e6f1f4'
   - '[实测池lemon] 比利时 1-3MB/s 4a0f97'
-  - '[实测池lemon] 美国 1-3MB/s 231ba7'
-  - '[实测池lemon] 新加坡 1-3MB/s a705cd'
-  - '[实测池lemon] 瑞士 1-3MB/s f42fa3'
-  - '[实测池lemon] 美国 1-3MB/s 29a1bf'
-  - '[实测池lemon] 新加坡 1-3MB/s 53164c'
 - name: 📱社交
   type: select
   proxies:
@@ -14751,7 +14792,8 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] HK-Tsing Yi-285532-ucpm'
+  - '[防失联公益] HK-Hong Kong-h-2421921-uupd'
+  - '[防失联公益] HK-Hong Kong-62044-upfl'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (2)'
   - '[yoyapai免] 🇭🇰HK香港丨yoyapai.com (3)'
@@ -14819,6 +14861,7 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - '[防失联公益] JP-Tokyo-1361044-uufl'
   - '[防失联公益] JP-Tokyo-13610423-uugg'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com'
   - '[yoyapai免] 🇯🇵JP日本節點丨yoyapai.com (2)'
@@ -14865,7 +14908,7 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] SG-Singapore-4261387-uaup'
+  - '[防失联公益] SG-Singapore-h-761453-upgf'
   - '[防失联公益] SG-Singapore-80225-uuld'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com'
   - '[yoyapai免] 🇸🇬SG新加坡丨yoyapai.com (2)'
@@ -14903,19 +14946,23 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - '[防失联公益] US-Phoenix-91539318-uamc'
-  - '[防失联公益] US-San Jose-82214-uadp'
-  - '[防失联公益] US-Chicago-21918711-uagl'
-  - '[防失联公益] US-Los Angeles-81993521-ufac'
-  - '[防失联公益] US-San Jose-82214-fulm'
-  - '[防失联公益] US-Los Angeles-81993520-uacj'
-  - '[防失联公益] US-Los Angeles-81993521-fulf'
-  - '[防失联公益] US-San Jose-62352026-uadm'
-  - '[防失联公益] US-San Jose-82214-ualu'
-  - '[防失联公益] US-Los Angeles-81993520-fucf'
-  - '[防失联公益] US-San Jose-82214-fujf'
-  - '[防失联公益] US-Los Angeles-81993520-fula'
-  - '[防失联公益] US-Los Angeles-81993520-uudu'
+  - '[防失联公益] US-Chicago-h-39705-ffam'
+  - '[防失联公益] US-Dallas-h-83793-fpaf'
+  - '[防失联公益] US-Dallas-h-83799-fflj'
+  - '[防失联公益] US-Dallas-h-8379-ffmm'
+  - '[防失联公益] US-Los Angeles-6241106-fjuu'
+  - '[防失联公益] US-Dallas-h-83794-ffau'
+  - '[防失联公益] US-Dallas-h-837914-ffac'
+  - '[防失联公益] US-Denver-11504-fpul'
+  - '[防失联公益] US-Dallas-h-83799-ffaf'
+  - '[防失联公益] US-Denver-11502-ffdc'
+  - '[防失联公益] US-Chicago-4120617-uapp'
+  - '[防失联公益] US-Miami-23315919-uapa'
+  - '[防失联公益] US-Los Angeles-28193-uagd'
+  - '[防失联公益] US-Dallas-1331761-uacc'
+  - '[防失联公益] US-New York-1611928-fjlp'
+  - '[防失联公益] US-New York-9882113-fplp'
+  - '[防失联公益] US-Los Angeles-81993519-uapg'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸 US美國丨yoyapai.com (2)'
   - '[yoyapai免] 🇺🇸US美國丨yoyapai.com (3)'
@@ -15059,10 +15106,8 @@ proxy-groups:
   - '[实测池lemon] 美国 1-3MB/s 56dd26'
   - '[实测池lemon] 美国 1-3MB/s 5fb643'
   - '[实测池lemon] 美国 <1MB/s 31fa22'
-  - '[实测池lemon] 美国 1-3MB/s b05663'
   - '[实测池lemon] 美国 1-3MB/s 8303a4'
   - '[实测池lemon] 美国 1-3MB/s 5f3ff9'
-  - '[实测池lemon] 美国 1-3MB/s b0a7b1'
   - '[实测池lemon] 美国 1-3MB/s ca3364'
   - '[实测池lemon] 美国 1-3MB/s dd22cf'
   - '[实测池lemon] 美国 1-3MB/s b34f5e'
@@ -15135,6 +15180,7 @@ proxy-groups:
   - '[小时池zhuha] US - zhuhai.uk 05'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
+- DOMAIN-KEYWORD,douyin,DIRECT
 - DOMAIN-KEYWORD,antigravity,✨Gemini专用
 - DOMAIN-SUFFIX,antigravity.google,✨Gemini专用
 - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,✨Gemini专用
