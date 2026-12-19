@@ -96,6 +96,43 @@ proxy-providers:
       interval: 600
       url: https://www.gstatic.com/generate_204
 
+  公开池HDYOU-1219:
+    type: http
+    url: "https://raw.githubusercontent.com/HDYOU/porxy/main/rules/github-clash-all.yaml"
+    interval: 7200
+    path: ./providers/hdyou1219.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  实测池lemonnova-1219:
+    type: http
+    url: "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml"
+    interval: 86400
+    path: ./providers/lemonnova1219.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  公开池ts-sf-1219:
+    type: http
+    url: "https://raw.githubusercontent.com/ts-sf/fly/main/clash"
+    interval: 21600
+    path: ./providers/tssf1219.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  小时池zhuhai-1219:
+    type: http
+    url: "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml"
+    interval: 3600
+    path: ./providers/zhuhai1219.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -109,6 +146,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     proxies:
       - 自动最快
       - 🤖GPT专用
@@ -132,6 +173,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -148,6 +193,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -165,6 +214,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: https://chatgpt.com/
     interval: 120
     tolerance: 50
@@ -184,6 +237,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: https://gemini.google.com/app
     interval: 120
     tolerance: 50
@@ -203,6 +260,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -222,6 +283,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -239,6 +304,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -256,6 +325,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -273,6 +346,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -299,6 +376,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -317,6 +398,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -335,6 +420,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -353,6 +442,10 @@ proxy-groups:
       - 61国家宽-1219
       - 60G专线-1219
       - CF自建优选
+      - 公开池HDYOU-1219
+      - 实测池lemonnova-1219
+      - 公开池ts-sf-1219
+      - 小时池zhuhai-1219
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
