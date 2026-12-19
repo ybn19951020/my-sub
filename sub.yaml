@@ -429,6 +429,7 @@ proxy-groups:
     filter: '(?i)美国|US|USA|America|Los Angeles|San Jose|🇺🇸'
 
 rules:
+  - DOMAIN-KEYWORD,doubao,DIRECT
   - DOMAIN-KEYWORD,antigravity,✨Gemini专用
   - DOMAIN-SUFFIX,antigravity.google,✨Gemini专用
   - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,✨Gemini专用

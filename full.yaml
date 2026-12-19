@@ -15140,6 +15140,7 @@ proxy-groups:
   - '[小时池zhuha] US - zhuhai.uk 03'
   - '[小时池zhuha] US - zhuhai.uk'
 rules:
+- DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,antigravity,✨Gemini专用
 - DOMAIN-SUFFIX,antigravity.google,✨Gemini专用
 - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,✨Gemini专用
