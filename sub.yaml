@@ -86,16 +86,6 @@ proxy-providers:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-  CF自建优选:
-    type: http
-    url: "https://raw.githubusercontent.com/ybn19951020/my-sub/main/cf.yaml"
-    interval: 86400
-    path: ./providers/cf.yaml
-    health-check:
-      enable: true
-      interval: 600
-      url: https://www.gstatic.com/generate_204
-
   公开池HDYOU-1219:
     type: http
     url: "https://raw.githubusercontent.com/HDYOU/porxy/main/rules/github-clash-all.yaml"
@@ -145,7 +135,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -172,7 +161,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -192,7 +180,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -213,7 +200,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -236,7 +222,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -259,7 +244,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -282,7 +266,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -303,7 +286,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -324,7 +306,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -345,7 +326,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -375,7 +355,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -397,7 +376,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -419,7 +397,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -441,7 +418,6 @@ proxy-groups:
       - 全球专线家宽-1219
       - 61国家宽-1219
       - 60G专线-1219
-      - CF自建优选
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
