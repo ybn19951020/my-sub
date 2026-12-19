@@ -179,10 +179,10 @@ proxy-groups:
       - 60G专线-1219
       - 虾佬家宽-1219
       - CF自建优选
-    url: http://www.gstatic.com/generate_204
-    interval: 300
+    url: https://chatgpt.com/
+    interval: 120
     tolerance: 50
-    lazy: true
+    lazy: false
     filter: '(?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷'
     exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia'
 
@@ -199,10 +199,10 @@ proxy-groups:
       - 60G专线-1219
       - 虾佬家宽-1219
       - CF自建优选
-    url: http://www.gstatic.com/generate_204
-    interval: 300
+    url: https://gemini.google.com/app
+    interval: 120
     tolerance: 50
-    lazy: true
+    lazy: false
     filter: '(?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷'
     exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia'
 
