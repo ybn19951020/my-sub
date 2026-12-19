@@ -48,15 +48,6 @@ proxy-providers:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-  自购380G-约12月20日到期:
-    type: http
-    url: "https://wode-jc.com/sub/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbXg4ZGxnNmExbDU3Z3Rxb2Z5bDZrZHRuIiwic3ViIjoiY214OGRsZzZhMWw1N2d0cW9meWw2a2R0biIsInR5cGUiOiJzdWJzY3JpcHRpb24iLCJqdGkiOiIzZGQwODFhMS05MDFiLTRmOWEtOGU2Yi0yNGZjNGU3ZDQ3MGYiLCJpYXQiOjE3OTY0OTI1NzYsImV4cCI6MTc5ODczMjc5OX0.sVbVSpMTucghgKsGZOINReSbT0dbuYyVjmV538jagow"
-    interval: 3600
-    path: ./providers/zigou380g.yaml
-    health-check:
-      enable: true
-      interval: 600
-      url: https://www.gstatic.com/generate_204
 
   61国家宽-1219:
     type: http
@@ -122,7 +113,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -147,7 +137,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -165,7 +154,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -184,7 +172,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -207,7 +194,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -230,7 +216,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -253,7 +238,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -276,7 +260,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -295,7 +278,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -314,7 +296,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -333,7 +314,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -361,7 +341,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -381,7 +360,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -401,7 +379,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
@@ -421,7 +398,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 自购380G-约12月20日到期
       - 61国家宽-1219
       - 60G专线-1219
       - 公开池HDYOU-1219
