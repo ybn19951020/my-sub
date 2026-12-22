@@ -3872,6 +3872,33 @@ proxies:
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
+- name: '[AnyTLS高速] 美国-高速L4'
+  type: anytls
+  server: 38.65.91.104
+  port: 10200
+  password: b5e60a73-f084-4615-bc70-9a4c92d2ee03
+  udp: true
+  sni: noded22.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS高速] 美国-高速L5'
+  type: anytls
+  server: 38.255.16.44
+  port: 10200
+  password: 6e2af299-0ed7-4bcf-be92-98fafacc3869
+  udp: true
+  sni: noded21.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS高速] 美国-高速L3'
+  type: anytls
+  server: 38.65.92.228
+  port: 10200
+  password: 30805044-045d-4d99-af93-0108cc3ce3e7
+  udp: true
+  sni: noded20.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -4160,6 +4187,9 @@ proxy-groups:
   - '[公开池tssf] US41'
   - '[小时池zhuhai] TW - zhuhai.uk'
   - '[小时池zhuhai] DE - zhuhai.uk 04'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -4440,6 +4470,9 @@ proxy-groups:
   - '[公开池tssf] US41'
   - '[小时池zhuhai] TW - zhuhai.uk'
   - '[小时池zhuhai] DE - zhuhai.uk 04'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -4458,6 +4491,9 @@ proxy-groups:
   - '[公开池HDYOU] 🇺🇸 美国 | USA-16 | 2.5MB/s'
   - '[实测池lemon] 美国 1-3MB/s b7b3ba'
   - '[公开池tssf] US25 11.1MB/s'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: 🤖GPT专用
   type: url-test
   url: https://chatgpt.com/
@@ -4544,6 +4580,9 @@ proxy-groups:
   - '[公开池tssf] US39'
   - '[公开池tssf] US40'
   - '[公开池tssf] US41'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -4630,6 +4669,9 @@ proxy-groups:
   - '[公开池tssf] US39'
   - '[公开池tssf] US40'
   - '[公开池tssf] US41'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -4716,6 +4758,9 @@ proxy-groups:
   - '[公开池tssf] US39'
   - '[公开池tssf] US40'
   - '[公开池tssf] US41'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -4998,6 +5043,9 @@ proxy-groups:
   - '[公开池tssf] US41'
   - '[小时池zhuhai] TW - zhuhai.uk'
   - '[小时池zhuhai] DE - zhuhai.uk 04'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -5160,6 +5208,9 @@ proxy-groups:
   - '[公开池tssf] US39'
   - '[公开池tssf] US40'
   - '[公开池tssf] US41'
+  - '[AnyTLS高速] 美国-高速L4'
+  - '[AnyTLS高速] 美国-高速L5'
+  - '[AnyTLS高速] 美国-高速L3'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
