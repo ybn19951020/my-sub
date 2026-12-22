@@ -1,18 +1,12 @@
-# 打野节点合并订阅（Clash / Mihomo / Clash Verge / FlClash 等导入此文件即可）
-# 来源：Linux.do 公开分享，2026-12-17 整理。客户端会自动拉取下面每个订阅源并合并。
-# 注意：免费/共享节点寿命短、可能随时失效或被限流；重要账号（银行、主邮箱等）不要走这些节点。
-# 某个源失效时，在客户端里删掉对应 provider 即可；我这边每天检查时看到新节点会更新此文件。
-
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
-
 proxy-providers:
   防失联公益:
     type: http
-    url: "https://234.qzz.io/fsllistyaml"
+    url: https://234.qzz.io/fsllistyaml
     interval: 86400
     path: ./providers/fangshilian.yaml
     health-check:
@@ -21,38 +15,34 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
   yoyapai免费节点1216:
     type: http
-    url: "https://freenode.yoyapai.com/2026/12/16-yoyapai.com-clash-vpn-mian-fei-jiedian.yaml"
+    url: https://freenode.yoyapai.com/2026/12/16-yoyapai.com-clash-vpn-mian-fei-jiedian.yaml
     interval: 86400
     path: ./providers/yoyapai.yaml
     health-check:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-
   实测存活148个-1217:
     type: http
-    url: "https://raw.githubusercontent.com/ybn19951020/my-sub/main/alive.yaml"
+    url: https://raw.githubusercontent.com/ybn19951020/my-sub/main/alive.yaml
     interval: 86400
     path: ./providers/alive.yaml
     health-check:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-
   长期维护订阅-1218:
     type: http
-    url: "https://proxy.jimobenpao.com/54a84681-99f5-4cff-b42a-832746b0877d/sub?domain=x.jimobenpao.com&epd=yes&epi=yes&egi=yes&ev=yes&ispUnicom=no&dkby=yes&target=clash"
+    url: https://proxy.jimobenpao.com/54a84681-99f5-4cff-b42a-832746b0877d/sub?domain=x.jimobenpao.com&epd=yes&epi=yes&egi=yes&ev=yes&ispUnicom=no&dkby=yes&target=clash
     interval: 86400
     path: ./providers/changqi1218.yaml
     health-check:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-
-
   公开池HDYOU-1219:
     type: http
-    url: "https://raw.githubusercontent.com/HDYOU/porxy/main/rules/github-clash-all.yaml"
+    url: https://raw.githubusercontent.com/HDYOU/porxy/main/rules/github-clash-all.yaml
     interval: 7200
     path: ./providers/hdyou1219.yaml
     health-check:
@@ -61,7 +51,7 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
   实测池lemonnova-1219:
     type: http
-    url: "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml"
+    url: https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml
     interval: 86400
     path: ./providers/lemonnova1219.yaml
     health-check:
@@ -70,7 +60,7 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
   公开池ts-sf-1219:
     type: http
-    url: "https://raw.githubusercontent.com/ts-sf/fly/main/clash"
+    url: https://raw.githubusercontent.com/ts-sf/fly/main/clash
     interval: 21600
     path: ./providers/tssf1219.yaml
     health-check:
@@ -79,360 +69,392 @@ proxy-providers:
       url: https://www.gstatic.com/generate_204
   小时池zhuhai-1219:
     type: http
-    url: "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml"
+    url: https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
     interval: 3600
     path: ./providers/zhuhai1219.yaml
     health-check:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
-
+  公开池DaBao-1223:
+    type: http
+    url: https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/base64
+    interval: 21600
+    path: ./providers/公开池DaBao-1223.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
+  公开池haiwanai-1223:
+    type: http
+    url: https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
+    interval: 21600
+    path: ./providers/公开池haiwanai-1223.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
 proxy-groups:
-  - name: 🚀 节点选择
-    type: select
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    proxies:
-      - 自动最快
-      - 🤖GPT专用
-      - ✨Gemini专用
-      - 🤖AI专用
-      - 🇭🇰香港
-      - 🇯🇵日本
-      - 🇸🇬新加坡
-      - 🇺🇸美国
-      - ♻️ 自动选择
-      - DIRECT
-  - name: ♻️ 自动选择
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-
-  - name: 自动最快
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-
-  - name: 🚀高速组
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-    filter: '(?i)(日本|JP|Japan|Tokyo|🇯🇵|美国|US|USA|🇺🇸|新加坡|SG|Singapore|🇸🇬|韩国|KR|Korea|Seoul|🇰🇷).*MB/s'
-    exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼'
-
-  - name: 🤖GPT专用
-    type: url-test
-    proxies:
-      - 🚀高速组
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: https://chatgpt.com/
-    interval: 120
-    tolerance: 50
-    lazy: false
-    filter: '(?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷'
-    exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia'
-
-  - name: ✨Gemini专用
-    type: url-test
-    proxies:
-      - 🚀高速组
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: https://gemini.google.com/app
-    interval: 120
-    tolerance: 50
-    lazy: false
-    filter: '(?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷'
-    exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia'
-
-  - name: 🤖AI专用
-    type: url-test
-    proxies:
-      - 🚀高速组
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-    filter: '(?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷'
-    exclude-filter: '(?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia'
-
-  - name: 📺流媒体
-    type: url-test
-    proxies:
-      - 🚀高速组
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-
-  - name: ✈️Telegram
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-
-  - name: 🎮游戏
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-
-  - name: ⬇️下载
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-
-  - name: 📱社交
-    type: select
-    proxies:
-      - 🇭🇰香港
-      - 🇯🇵日本
-      - 🇸🇬新加坡
-      - 🇺🇸美国
-      - 自动最快
-
-  - name: 🇭🇰香港
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-    filter: '(?i)香港|HK|Hong ?Kong|🇭🇰'
-
-  - name: 🇯🇵日本
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-    filter: '(?i)日本|JP|Japan|Tokyo|Osaka|🇯🇵'
-
-  - name: 🇸🇬新加坡
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-    filter: '(?i)新加坡|狮城|SG|Singapore|🇸🇬'
-
-  - name: 🇺🇸美国
-    type: url-test
-    use:
-      - 实测存活148个-1217
-      - 防失联公益
-      - yoyapai免费节点1216
-      - 长期维护订阅-1218
-      - 公开池HDYOU-1219
-      - 实测池lemonnova-1219
-      - 公开池ts-sf-1219
-      - 小时池zhuhai-1219
-    url: http://www.gstatic.com/generate_204
-    interval: 300
-    tolerance: 50
-    lazy: true
-    filter: '(?i)美国|US|USA|America|Los Angeles|San Jose|🇺🇸'
-
+- name: 🚀 节点选择
+  type: select
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  proxies:
+  - 自动最快
+  - 🤖GPT专用
+  - ✨Gemini专用
+  - 🤖AI专用
+  - 🇭🇰香港
+  - 🇯🇵日本
+  - 🇸🇬新加坡
+  - 🇺🇸美国
+  - ♻️ 自动选择
+  - DIRECT
+- name: ♻️ 自动选择
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 自动最快
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🚀高速组
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  filter: (?i)(日本|JP|Japan|Tokyo|🇯🇵|美国|US|USA|🇺🇸|新加坡|SG|Singapore|🇸🇬|韩国|KR|Korea|Seoul|🇰🇷).*MB/s
+  exclude-filter: (?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼
+- name: 🤖GPT专用
+  type: url-test
+  proxies:
+  - 🚀高速组
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: https://chatgpt.com/
+  interval: 120
+  tolerance: 50
+  lazy: false
+  filter: (?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷
+  exclude-filter: (?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia
+- name: ✨Gemini专用
+  type: url-test
+  proxies:
+  - 🚀高速组
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: https://gemini.google.com/app
+  interval: 120
+  tolerance: 50
+  lazy: false
+  filter: (?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷
+  exclude-filter: (?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia
+- name: 🤖AI专用
+  type: url-test
+  proxies:
+  - 🚀高速组
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  filter: (?i)日本|东京|大阪|JP|Japan|Tokyo|Osaka|🇯🇵|美国|洛杉矶|纽约|西雅图|硅谷|US|USA|America|Los Angeles|San Jose|New York|Seattle|🇺🇸|新加坡|狮城|SG|Singapore|🇸🇬|韩国|首尔|KR|Korea|Seoul|🇰🇷
+  exclude-filter: (?i)香港|HK|Hong ?Kong|🇭🇰|中国|大陆|CN|China|🇨🇳|台湾|台北|TW|Taiwan|🇹🇼|俄罗斯|Russia|澳洲|Australia
+- name: 📺流媒体
+  type: url-test
+  proxies:
+  - 🚀高速组
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: ✈️Telegram
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 🎮游戏
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: ⬇️下载
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 📱社交
+  type: select
+  proxies:
+  - 🇭🇰香港
+  - 🇯🇵日本
+  - 🇸🇬新加坡
+  - 🇺🇸美国
+  - 自动最快
+- name: 🇭🇰香港
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  filter: (?i)香港|HK|Hong ?Kong|🇭🇰
+- name: 🇯🇵日本
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  filter: (?i)日本|JP|Japan|Tokyo|Osaka|🇯🇵
+- name: 🇸🇬新加坡
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  filter: (?i)新加坡|狮城|SG|Singapore|🇸🇬
+- name: 🇺🇸美国
+  type: url-test
+  use:
+  - 实测存活148个-1217
+  - 防失联公益
+  - yoyapai免费节点1216
+  - 长期维护订阅-1218
+  - 公开池HDYOU-1219
+  - 实测池lemonnova-1219
+  - 公开池ts-sf-1219
+  - 小时池zhuhai-1219
+  - 公开池DaBao-1223
+  - 公开池haiwanai-1223
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  filter: (?i)美国|US|USA|America|Los Angeles|San Jose|🇺🇸
 rules:
-  - DOMAIN-KEYWORD,doubao,DIRECT
-  - DOMAIN-KEYWORD,douyin,DIRECT
-  - DOMAIN-KEYWORD,antigravity,✨Gemini专用
-  - DOMAIN-SUFFIX,antigravity.google,✨Gemini专用
-  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,✨Gemini专用
-  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,✨Gemini专用
-  - DOMAIN-KEYWORD,gemini,✨Gemini专用
-  - DOMAIN-KEYWORD,generativelanguage,✨Gemini专用
-  - DOMAIN-KEYWORD,makersuite,✨Gemini专用
-  - DOMAIN-SUFFIX,ai.google.dev,✨Gemini专用
-  - DOMAIN-SUFFIX,gemini.google.com,✨Gemini专用
-  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,✨Gemini专用
-  - DOMAIN-SUFFIX,aistudio.google.com,✨Gemini专用
-  - DOMAIN-SUFFIX,makersuite.google.com,✨Gemini专用
-  - DOMAIN-SUFFIX,bard.google.com,✨Gemini专用
-  - DOMAIN-SUFFIX,aiplatform.googleapis.com,✨Gemini专用
-  - DOMAIN-SUFFIX,openai.com,🤖GPT专用
-  - DOMAIN-SUFFIX,chatgpt.com,🤖GPT专用
-  - DOMAIN-SUFFIX,oaistatic.com,🤖GPT专用
-  - DOMAIN-SUFFIX,oaiusercontent.com,🤖GPT专用
-  - DOMAIN-SUFFIX,anthropic.com,🤖AI专用
-  - DOMAIN-SUFFIX,claude.ai,🤖AI专用
-  - DOMAIN-SUFFIX,claude.com,🤖AI专用
-  - DOMAIN-SUFFIX,perplexity.ai,🤖AI专用
-  - DOMAIN-SUFFIX,x.ai,🤖AI专用
-  - DOMAIN-SUFFIX,grok.com,🤖AI专用
-  - DOMAIN-SUFFIX,youtube.com,📺流媒体
-  - DOMAIN-SUFFIX,googlevideo.com,📺流媒体
-  - DOMAIN-SUFFIX,ytimg.com,📺流媒体
-  - DOMAIN-SUFFIX,netflix.com,📺流媒体
-  - DOMAIN-SUFFIX,nflxvideo.net,📺流媒体
-  - DOMAIN-SUFFIX,disneyplus.com,📺流媒体
-  - DOMAIN-SUFFIX,hulu.com,📺流媒体
-  - DOMAIN-SUFFIX,hbo.com,📺流媒体
-  - DOMAIN-SUFFIX,max.com,📺流媒体
-  - DOMAIN-SUFFIX,spotify.com,📺流媒体
-  - DOMAIN-SUFFIX,twitch.tv,📺流媒体
-  - DOMAIN-SUFFIX,telegram.org,✈️Telegram
-  - DOMAIN-SUFFIX,t.me,✈️Telegram
-  - DOMAIN-SUFFIX,telegram.me,✈️Telegram
-  - DOMAIN-SUFFIX,tdesktop.com,✈️Telegram
-  - DOMAIN-SUFFIX,steampowered.com,🎮游戏
-  - DOMAIN-SUFFIX,steamcommunity.com,🎮游戏
-  - DOMAIN-SUFFIX,steamstatic.com,🎮游戏
-  - DOMAIN-SUFFIX,epicgames.com,🎮游戏
-  - DOMAIN-SUFFIX,riotgames.com,🎮游戏
-  - DOMAIN-SUFFIX,leagueoflegends.com,🎮游戏
-  - DOMAIN-SUFFIX,battle.net,🎮游戏
-  - DOMAIN-SUFFIX,blizzard.com,🎮游戏
-  - DOMAIN-SUFFIX,xbox.com,🎮游戏
-  - DOMAIN-SUFFIX,playstation.com,🎮游戏
-  - DOMAIN-SUFFIX,nintendo.com,🎮游戏
-  - DOMAIN-SUFFIX,github.com,⬇️下载
-  - DOMAIN-SUFFIX,githubusercontent.com,⬇️下载
-  - DOMAIN-SUFFIX,gitlab.com,⬇️下载
-  - DOMAIN-SUFFIX,sourceforge.net,⬇️下载
-  - DOMAIN-SUFFIX,x.com,📱社交
-  - DOMAIN-SUFFIX,twitter.com,📱社交
-  - DOMAIN-SUFFIX,twimg.com,📱社交
-  - DOMAIN-SUFFIX,t.co,📱社交
-  - DOMAIN-SUFFIX,instagram.com,📱社交
-  - DOMAIN-SUFFIX,cdninstagram.com,📱社交
-  - DOMAIN-SUFFIX,facebook.com,📱社交
-  - DOMAIN-SUFFIX,fbcdn.net,📱社交
-  - DOMAIN-SUFFIX,threads.net,📱社交
-  - DOMAIN-SUFFIX,reddit.com,📱社交
-  - DOMAIN-SUFFIX,redd.it,📱社交
-  - DOMAIN-SUFFIX,discord.com,📱社交
-  - DOMAIN-SUFFIX,discordapp.com,📱社交
-  - DOMAIN-SUFFIX,tiktok.com,📱社交
-  - GEOSITE,cn,DIRECT
-  - GEOIP,CN,DIRECT
-  - MATCH,🚀 节点选择
+- DOMAIN-KEYWORD,doubao,DIRECT
+- DOMAIN-KEYWORD,douyin,DIRECT
+- DOMAIN-KEYWORD,antigravity,✨Gemini专用
+- DOMAIN-SUFFIX,antigravity.google,✨Gemini专用
+- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,✨Gemini专用
+- DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,✨Gemini专用
+- DOMAIN-KEYWORD,gemini,✨Gemini专用
+- DOMAIN-KEYWORD,generativelanguage,✨Gemini专用
+- DOMAIN-KEYWORD,makersuite,✨Gemini专用
+- DOMAIN-SUFFIX,ai.google.dev,✨Gemini专用
+- DOMAIN-SUFFIX,gemini.google.com,✨Gemini专用
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,✨Gemini专用
+- DOMAIN-SUFFIX,aistudio.google.com,✨Gemini专用
+- DOMAIN-SUFFIX,makersuite.google.com,✨Gemini专用
+- DOMAIN-SUFFIX,bard.google.com,✨Gemini专用
+- DOMAIN-SUFFIX,aiplatform.googleapis.com,✨Gemini专用
+- DOMAIN-SUFFIX,openai.com,🤖GPT专用
+- DOMAIN-SUFFIX,chatgpt.com,🤖GPT专用
+- DOMAIN-SUFFIX,oaistatic.com,🤖GPT专用
+- DOMAIN-SUFFIX,oaiusercontent.com,🤖GPT专用
+- DOMAIN-SUFFIX,anthropic.com,🤖AI专用
+- DOMAIN-SUFFIX,claude.ai,🤖AI专用
+- DOMAIN-SUFFIX,claude.com,🤖AI专用
+- DOMAIN-SUFFIX,perplexity.ai,🤖AI专用
+- DOMAIN-SUFFIX,x.ai,🤖AI专用
+- DOMAIN-SUFFIX,grok.com,🤖AI专用
+- DOMAIN-SUFFIX,youtube.com,📺流媒体
+- DOMAIN-SUFFIX,googlevideo.com,📺流媒体
+- DOMAIN-SUFFIX,ytimg.com,📺流媒体
+- DOMAIN-SUFFIX,netflix.com,📺流媒体
+- DOMAIN-SUFFIX,nflxvideo.net,📺流媒体
+- DOMAIN-SUFFIX,disneyplus.com,📺流媒体
+- DOMAIN-SUFFIX,hulu.com,📺流媒体
+- DOMAIN-SUFFIX,hbo.com,📺流媒体
+- DOMAIN-SUFFIX,max.com,📺流媒体
+- DOMAIN-SUFFIX,spotify.com,📺流媒体
+- DOMAIN-SUFFIX,twitch.tv,📺流媒体
+- DOMAIN-SUFFIX,telegram.org,✈️Telegram
+- DOMAIN-SUFFIX,t.me,✈️Telegram
+- DOMAIN-SUFFIX,telegram.me,✈️Telegram
+- DOMAIN-SUFFIX,tdesktop.com,✈️Telegram
+- DOMAIN-SUFFIX,steampowered.com,🎮游戏
+- DOMAIN-SUFFIX,steamcommunity.com,🎮游戏
+- DOMAIN-SUFFIX,steamstatic.com,🎮游戏
+- DOMAIN-SUFFIX,epicgames.com,🎮游戏
+- DOMAIN-SUFFIX,riotgames.com,🎮游戏
+- DOMAIN-SUFFIX,leagueoflegends.com,🎮游戏
+- DOMAIN-SUFFIX,battle.net,🎮游戏
+- DOMAIN-SUFFIX,blizzard.com,🎮游戏
+- DOMAIN-SUFFIX,xbox.com,🎮游戏
+- DOMAIN-SUFFIX,playstation.com,🎮游戏
+- DOMAIN-SUFFIX,nintendo.com,🎮游戏
+- DOMAIN-SUFFIX,github.com,⬇️下载
+- DOMAIN-SUFFIX,githubusercontent.com,⬇️下载
+- DOMAIN-SUFFIX,gitlab.com,⬇️下载
+- DOMAIN-SUFFIX,sourceforge.net,⬇️下载
+- DOMAIN-SUFFIX,x.com,📱社交
+- DOMAIN-SUFFIX,twitter.com,📱社交
+- DOMAIN-SUFFIX,twimg.com,📱社交
+- DOMAIN-SUFFIX,t.co,📱社交
+- DOMAIN-SUFFIX,instagram.com,📱社交
+- DOMAIN-SUFFIX,cdninstagram.com,📱社交
+- DOMAIN-SUFFIX,facebook.com,📱社交
+- DOMAIN-SUFFIX,fbcdn.net,📱社交
+- DOMAIN-SUFFIX,threads.net,📱社交
+- DOMAIN-SUFFIX,reddit.com,📱社交
+- DOMAIN-SUFFIX,redd.it,📱社交
+- DOMAIN-SUFFIX,discord.com,📱社交
+- DOMAIN-SUFFIX,discordapp.com,📱社交
+- DOMAIN-SUFFIX,tiktok.com,📱社交
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
