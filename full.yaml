@@ -5434,6 +5434,1228 @@ proxies:
   udp: true
   skip-cert-verify: true
   sni: hk.catxstar.com
+- name: '[HelloProxy] JP-01 · VLESS'
+  type: vless
+  server: 88.216.193.204
+  port: 443
+  udp: true
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  tls: true
+  servername: jp.bvps.cloud
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: cb8f5700dbc2f15f
+- name: '[HelloProxy] JP-02 · VLESS'
+  type: vless
+  server: 38.207.136.179
+  port: 443
+  udp: true
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: safari
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+- name: '[HelloProxy] JP-03 · VLESS'
+  type: vless
+  server: 31.76.91.127
+  port: 443
+  udp: true
+  uuid: 66c1f7e1-2c1f-4066-886c-3ce2c369b469
+  tls: true
+  servername: 8.8.8.8
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: BrviUqqkyWBgfB9QAouW-Te4F6MG23B5LkFTEIr7znU
+    short-id: c6d4905edf82fff7
+- name: '[HelloProxy] JP-02 · TROJAN'
+  type: trojan
+  server: 94.177.131.173
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: '[HelloProxy] SG-01 · VLESS'
+  type: vless
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+- name: '[HelloProxy] SG-02 · VLESS'
+  type: vless
+  server: 66.90.116.135
+  port: 443
+  udp: true
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+- name: '[HelloProxy] SG-01 · HYSTERIA2'
+  type: hysteria2
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  password: f87376e17da040ed04c9665ce8972930
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: '[HelloProxy] SG-04 · VMESS'
+  type: vmess
+  server: 64.204.147.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] SG-03 · SS'
+  type: ss
+  server: 149.88.107.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] SG-04 · SS'
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] HK-01 · TROJAN'
+  type: trojan
+  server: peaceful-lamprey.otter826.click
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: peaceful-lamprey.otter826.click
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: '[HelloProxy] US-02 · VLESS'
+  type: vless
+  server: 176.108.254.84
+  port: 443
+  udp: true
+  uuid: 66c1f7e1-2c1f-4066-886c-3ce2c369b469
+  tls: true
+  servername: 8.8.8.8
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Q725LjuAyWf4SCRe_kpCVNieeH6kjXFLF3N7oZ8cB10
+    short-id: 0d5611723bc4aaf5
+- name: '[HelloProxy] US-01 · HYSTERIA2'
+  type: hysteria2
+  server: 23.226.134.9
+  port: 443
+  udp: true
+  password: b0ea8cd77fd9a48858ec
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: '[HelloProxy] US-14 · SS'
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+  udp: true
+- name: '[HelloProxy] US-24 · SS'
+  type: ss
+  server: 108.181.9.202
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: G5p6ww4o67HB
+  udp: true
+- name: '[HelloProxy] US-37 · SS'
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '[HelloProxy] US-41 · SS'
+  type: ss
+  server: 173.244.56.6
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '[HelloProxy] US-44 · SS'
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: '[HelloProxy] US-46 · SS'
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+- name: '[HelloProxy] US-54 · SS'
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+- name: '[HelloProxy] US-01 · VLESS'
+  type: vless
+  server: 15.204.97.216
+  port: 23576
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  servername: fuck.rkn
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '[HelloProxy] US-01 · TROJAN'
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: '[HelloProxy] US-02 · HYSTERIA2'
+  type: hysteria2
+  server: 104.105.95.253
+  port: 52446
+  password: 28b48446ccb714a831ed40b9dbd845e9
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 38db7215428a2328ac66f512b3782c7d
+- name: '[HelloProxy] US-02 · VMESS'
+  type: vmess
+  server: 158.173.4.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    path: /
+- name: '[HelloProxy] US-03 · VMESS'
+  type: vmess
+  server: 45.43.192.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-04 · VMESS'
+  type: vmess
+  server: 158.173.4.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-06 · VMESS'
+  type: vmess
+  server: 45.43.206.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-07 · VMESS'
+  type: vmess
+  server: 45.86.49.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-08 · VMESS'
+  type: vmess
+  server: 172.252.128.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-09 · VMESS'
+  type: vmess
+  server: 45.43.206.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-13 · VMESS'
+  type: vmess
+  server: 82.153.62.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-14 · VMESS'
+  type: vmess
+  server: 82.153.62.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-15 · VMESS'
+  type: vmess
+  server: 173.232.182.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-16 · VMESS'
+  type: vmess
+  server: 82.153.62.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-17 · VMESS'
+  type: vmess
+  server: 173.232.182.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-18 · VMESS'
+  type: vmess
+  server: 173.232.182.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-23 · VMESS'
+  type: vmess
+  server: 40.27.216.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-24 · VMESS'
+  type: vmess
+  server: 40.27.216.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-33 · VMESS'
+  type: vmess
+  server: 62.169.132.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-34 · VMESS'
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-35 · VMESS'
+  type: vmess
+  server: 76.9.109.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-36 · VMESS'
+  type: vmess
+  server: 76.9.109.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-37 · VMESS'
+  type: vmess
+  server: 68.67.199.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-38 · VMESS'
+  type: vmess
+  server: 76.9.109.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    headers:
+      Host: xmfhlpy.com
+    path: /
+- name: '[HelloProxy] US-40 · VMESS'
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-45 · VMESS'
+  type: vmess
+  server: 178.93.212.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-46 · VMESS'
+  type: vmess
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] US-47 · VMESS'
+  type: vmess
+  server: 151.247.78.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    path: /
+- name: '[HelloProxy] US-50 · VMESS'
+  type: vmess
+  server: 151.247.88.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-25 · SS'
+  type: ss
+  server: 18.202.221.143
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: k8nJDWKBoneRFXohxyula3BsQtZYtEUfw85e/qoe0FI=
+  udp: true
+- name: '[HelloProxy] DE-02 · VLESS'
+  type: vless
+  server: 64.204.147.52
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[HelloProxy] DE-01 · VMESS'
+  type: vmess
+  server: 176.126.194.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-06 · VMESS'
+  type: vmess
+  server: 158.173.140.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-07 · VMESS'
+  type: vmess
+  server: 40.27.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-14 · VMESS'
+  type: vmess
+  server: 188.191.111.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-15 · VMESS'
+  type: vmess
+  server: 68.67.199.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-21 · VMESS'
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-25 · VMESS'
+  type: vmess
+  server: 151.242.31.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-26 · VMESS'
+  type: vmess
+  server: 151.242.31.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-27 · VMESS'
+  type: vmess
+  server: 151.242.31.159
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-29 · VMESS'
+  type: vmess
+  server: 64.204.147.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-27 · SS'
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] DE-28 · SS'
+  type: ss
+  server: 93.177.115.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] DE-29 · SS'
+  type: ss
+  server: 202.50.253.9
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] DE-02 · VMESS'
+  type: vmess
+  server: 82.153.62.189
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DE-03 · VMESS'
+  type: vmess
+  server: 82.153.62.133
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    headers:
+      Host: xmfhlpy.com
+    path: /
+- name: '[HelloProxy] DE-04 · VMESS'
+  type: vmess
+  server: 82.153.62.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] CA-20 · SS'
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+- name: '[HelloProxy] CA-03 · VMESS'
+  type: vmess
+  server: 82.110.60.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] CA-05 · VMESS'
+  type: vmess
+  server: 185.164.175.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] CA-08 · VMESS'
+  type: vmess
+  server: 95.215.201.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] CA-14 · VMESS'
+  type: vmess
+  server: 188.191.111.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] CA-31 · VMESS'
+  type: vmess
+  server: 188.191.111.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    path: /
+- name: '[HelloProxy] CA-01 · SS'
+  type: ss
+  server: 185.122.130.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] CA-09 · SS'
+  type: ss
+  server: 62.169.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] CA-11 · SS'
+  type: ss
+  server: 185.155.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] CA-27 · SS'
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] CA-30 · SS'
+  type: ss
+  server: 93.177.115.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] CA-31 · SS'
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] CA-04 · VMESS'
+  type: vmess
+  server: 173.232.182.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] CA-06 · VMESS'
+  type: vmess
+  server: 82.153.62.178
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    path: /
+- name: '[HelloProxy] CA-07 · VMESS'
+  type: vmess
+  server: 173.232.182.141
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    headers:
+      Host: xmfhlpy.com
+- name: '[HelloProxy] CA-09 · VMESS'
+  type: vmess
+  server: 173.232.182.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-09 · SS'
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '[HelloProxy] GB-10 · SS'
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '[HelloProxy] GB-12 · SS'
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: '[HelloProxy] GB-01 · VMESS'
+  type: vmess
+  server: 176.126.194.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    headers:
+      Host: xmfhlpy.com
+- name: '[HelloProxy] GB-02 · VMESS'
+  type: vmess
+  server: 176.126.194.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-05 · VMESS'
+  type: vmess
+  server: 185.122.130.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-12 · VMESS'
+  type: vmess
+  server: 188.221.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-15 · VMESS'
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-18 · VMESS'
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-19 · VMESS'
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-21 · VMESS'
+  type: vmess
+  server: 82.110.49.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] GB-03 · VMESS'
+  type: vmess
+  server: 176.126.192.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] NL-01 · VLESS'
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  servername: fuck.rkn
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '[HelloProxy] NL-01 · HYSTERIA2'
+  type: hysteria2
+  server: 172.235.182.106
+  port: 47751
+  udp: true
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+- name: '[HelloProxy] NL-02 · VMESS'
+  type: vmess
+  server: 82.23.165.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] NL-03 · VMESS'
+  type: vmess
+  server: 185.155.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+  tcp-opts:
+    headers:
+      Host: xmfhlpy.com
+- name: '[HelloProxy] NL-03 · SS'
+  type: ss
+  server: 185.155.103.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] NL-01 · VMESS'
+  type: vmess
+  server: 173.232.182.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] NL-04 · VMESS'
+  type: vmess
+  server: 151.247.88.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] AU-01 · TROJAN'
+  type: trojan
+  server: glad-mallard.otter826.click
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+  client-fingerprint: chrome
+- name: '[HelloProxy] AU-02 · TROJAN'
+  type: trojan
+  server: inviting-serval.otter826.click
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: inviting-serval.otter826.click
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: '[HelloProxy] AU-03 · TROJAN'
+  type: trojan
+  server: 87.121.33.34
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: liked-doe.otter826.click
+  client-fingerprint: chrome
+  skip-cert-verify: true
+- name: '[HelloProxy] AU-04 · TROJAN'
+  type: trojan
+  server: 87.121.33.113
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: glad-mallard.otter826.click
+  client-fingerprint: chrome
+- name: '[HelloProxy] AU-05 · TROJAN'
+  type: trojan
+  server: liked-doe.otter826.click
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: liked-doe.otter826.click
+  client-fingerprint: chrome
+- name: '[HelloProxy] AU-06 · TROJAN'
+  type: trojan
+  server: 87.121.33.206
+  port: 443
+  udp: true
+  password: UX82473651
+  sni: inviting-serval.otter826.click
+  client-fingerprint: chrome
+- name: '[HelloProxy] UA-01 · VMESS'
+  type: vmess
+  server: 178.93.212.204
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] UA-02 · VMESS'
+  type: vmess
+  server: 178.93.231.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] UA-03 · VMESS'
+  type: vmess
+  server: 178.93.212.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] IT-01 · SS'
+  type: ss
+  server: 202.50.253.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[HelloProxy] IT-02 · SS'
+  type: ss
+  server: 202.50.253.137
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] IT-04 · SS'
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] DK-02 · VMESS'
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: '[HelloProxy] DK-01 · SS'
+  type: ss
+  server: 158.173.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] DK-02 · SS'
+  type: ss
+  server: 158.173.142.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] ES-01 · SS'
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- name: '[HelloProxy] ES-02 · SS'
+  type: ss
+  server: 93.177.115.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] ES-03 · SS'
+  type: ss
+  server: 93.177.115.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] FR-01 · VLESS'
+  type: vless
+  server: 62.210.91.10
+  port: 23576
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  tls: true
+  servername: fuck.rkn
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '[HelloProxy] FR-01 · SS'
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] FR-02 · SS'
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[HelloProxy] SE-01 · VLESS'
+  type: vless
+  server: 94.185.83.38
+  port: 443
+  uuid: eb11f13e-ac07-0002-95c2-4df2c4851e15
+  flow: xtls-rprx-vision
+  tls: true
+  servername: brointelengence.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+- name: '[HelloProxy] SE-01 · HYSTERIA2'
+  type: hysteria2
+  server: 172.234.98.250
+  port: 31443
+  password: 34a91a2b6fa0fb39cbdb11578e190b71e943a8776548b6932d57985a3c6d0bd9
+  sni: api.push.apple.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD
+- name: '[HelloProxy] SE-01 · VMESS'
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -5862,6 +7084,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -6282,6 +7630,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -6703,6 +8177,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -6888,6 +8488,54 @@ proxy-groups:
   - '[haiwanai] 🇺🇸 美国 04'
   - '[haiwanai] 🇸🇬 新加坡 03'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -7057,6 +8705,54 @@ proxy-groups:
   - '[haiwanai] 🇺🇸 美国 04'
   - '[haiwanai] 🇸🇬 新加坡 03'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -7226,6 +8922,54 @@ proxy-groups:
   - '[haiwanai] 🇺🇸 美国 04'
   - '[haiwanai] 🇸🇬 新加坡 03'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -7648,6 +9392,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -8069,6 +9939,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -8490,6 +10486,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -8911,6 +11033,132 @@ proxy-groups:
   - '[haiwanai] 🇨🇦 加拿大 10'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
+  - '[HelloProxy] HK-01 · TROJAN'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
+  - '[HelloProxy] DE-25 · SS'
+  - '[HelloProxy] DE-02 · VLESS'
+  - '[HelloProxy] DE-01 · VMESS'
+  - '[HelloProxy] DE-06 · VMESS'
+  - '[HelloProxy] DE-07 · VMESS'
+  - '[HelloProxy] DE-14 · VMESS'
+  - '[HelloProxy] DE-15 · VMESS'
+  - '[HelloProxy] DE-21 · VMESS'
+  - '[HelloProxy] DE-25 · VMESS'
+  - '[HelloProxy] DE-26 · VMESS'
+  - '[HelloProxy] DE-27 · VMESS'
+  - '[HelloProxy] DE-29 · VMESS'
+  - '[HelloProxy] DE-27 · SS'
+  - '[HelloProxy] DE-28 · SS'
+  - '[HelloProxy] DE-29 · SS'
+  - '[HelloProxy] DE-02 · VMESS'
+  - '[HelloProxy] DE-03 · VMESS'
+  - '[HelloProxy] DE-04 · VMESS'
+  - '[HelloProxy] CA-20 · SS'
+  - '[HelloProxy] CA-03 · VMESS'
+  - '[HelloProxy] CA-05 · VMESS'
+  - '[HelloProxy] CA-08 · VMESS'
+  - '[HelloProxy] CA-14 · VMESS'
+  - '[HelloProxy] CA-31 · VMESS'
+  - '[HelloProxy] CA-01 · SS'
+  - '[HelloProxy] CA-09 · SS'
+  - '[HelloProxy] CA-11 · SS'
+  - '[HelloProxy] CA-27 · SS'
+  - '[HelloProxy] CA-30 · SS'
+  - '[HelloProxy] CA-31 · SS'
+  - '[HelloProxy] CA-04 · VMESS'
+  - '[HelloProxy] CA-06 · VMESS'
+  - '[HelloProxy] CA-07 · VMESS'
+  - '[HelloProxy] CA-09 · VMESS'
+  - '[HelloProxy] GB-09 · SS'
+  - '[HelloProxy] GB-10 · SS'
+  - '[HelloProxy] GB-12 · SS'
+  - '[HelloProxy] GB-01 · VMESS'
+  - '[HelloProxy] GB-02 · VMESS'
+  - '[HelloProxy] GB-05 · VMESS'
+  - '[HelloProxy] GB-12 · VMESS'
+  - '[HelloProxy] GB-15 · VMESS'
+  - '[HelloProxy] GB-18 · VMESS'
+  - '[HelloProxy] GB-19 · VMESS'
+  - '[HelloProxy] GB-21 · VMESS'
+  - '[HelloProxy] GB-03 · VMESS'
+  - '[HelloProxy] NL-01 · VLESS'
+  - '[HelloProxy] NL-01 · HYSTERIA2'
+  - '[HelloProxy] NL-02 · VMESS'
+  - '[HelloProxy] NL-03 · VMESS'
+  - '[HelloProxy] NL-03 · SS'
+  - '[HelloProxy] NL-01 · VMESS'
+  - '[HelloProxy] NL-04 · VMESS'
+  - '[HelloProxy] AU-01 · TROJAN'
+  - '[HelloProxy] AU-02 · TROJAN'
+  - '[HelloProxy] AU-03 · TROJAN'
+  - '[HelloProxy] AU-04 · TROJAN'
+  - '[HelloProxy] AU-05 · TROJAN'
+  - '[HelloProxy] AU-06 · TROJAN'
+  - '[HelloProxy] UA-01 · VMESS'
+  - '[HelloProxy] UA-02 · VMESS'
+  - '[HelloProxy] UA-03 · VMESS'
+  - '[HelloProxy] IT-01 · SS'
+  - '[HelloProxy] IT-02 · SS'
+  - '[HelloProxy] IT-04 · SS'
+  - '[HelloProxy] DK-02 · VMESS'
+  - '[HelloProxy] DK-01 · SS'
+  - '[HelloProxy] DK-02 · SS'
+  - '[HelloProxy] ES-01 · SS'
+  - '[HelloProxy] ES-02 · SS'
+  - '[HelloProxy] ES-03 · SS'
+  - '[HelloProxy] FR-01 · VLESS'
+  - '[HelloProxy] FR-01 · SS'
+  - '[HelloProxy] FR-02 · SS'
+  - '[HelloProxy] SE-01 · VLESS'
+  - '[HelloProxy] SE-01 · HYSTERIA2'
+  - '[HelloProxy] SE-01 · VMESS'
 - name: 📱社交
   type: select
   proxies:
@@ -8964,6 +11212,7 @@ proxy-groups:
   - '[DaBao] HK香港(mibei77.com 米贝节点分享) (4)'
   - '[DaBao] HK香港(mibei77.com 米贝节点分享) (5)'
   - '[haiwanai] 🇭🇰 香港 01'
+  - '[HelloProxy] HK-01 · TROJAN'
 - name: 🇯🇵日本
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -8989,6 +11238,10 @@ proxy-groups:
   - '[haiwanai] 🇯🇵 日本 04'
   - '[haiwanai] 🇯🇵 日本 05'
   - '[haiwanai] 🇯🇵 日本 19'
+  - '[HelloProxy] JP-01 · VLESS'
+  - '[HelloProxy] JP-02 · VLESS'
+  - '[HelloProxy] JP-03 · VLESS'
+  - '[HelloProxy] JP-02 · TROJAN'
 - name: 🇸🇬新加坡
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -9004,6 +11257,12 @@ proxy-groups:
   - '[haiwanai] 🇸🇬 新加坡 01'
   - '[haiwanai] 🇸🇬 新加坡 02'
   - '[haiwanai] 🇸🇬 新加坡 03'
+  - '[HelloProxy] SG-01 · VLESS'
+  - '[HelloProxy] SG-02 · VLESS'
+  - '[HelloProxy] SG-01 · HYSTERIA2'
+  - '[HelloProxy] SG-04 · VMESS'
+  - '[HelloProxy] SG-03 · SS'
+  - '[HelloProxy] SG-04 · SS'
 - name: 🇺🇸美国
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -9141,6 +11400,44 @@ proxy-groups:
   - '[haiwanai] 🇺🇸 美国 02'
   - '[haiwanai] 🇺🇸 美国 03'
   - '[haiwanai] 🇺🇸 美国 04'
+  - '[HelloProxy] US-02 · VLESS'
+  - '[HelloProxy] US-01 · HYSTERIA2'
+  - '[HelloProxy] US-14 · SS'
+  - '[HelloProxy] US-24 · SS'
+  - '[HelloProxy] US-37 · SS'
+  - '[HelloProxy] US-41 · SS'
+  - '[HelloProxy] US-44 · SS'
+  - '[HelloProxy] US-46 · SS'
+  - '[HelloProxy] US-54 · SS'
+  - '[HelloProxy] US-01 · VLESS'
+  - '[HelloProxy] US-01 · TROJAN'
+  - '[HelloProxy] US-02 · HYSTERIA2'
+  - '[HelloProxy] US-02 · VMESS'
+  - '[HelloProxy] US-03 · VMESS'
+  - '[HelloProxy] US-04 · VMESS'
+  - '[HelloProxy] US-06 · VMESS'
+  - '[HelloProxy] US-07 · VMESS'
+  - '[HelloProxy] US-08 · VMESS'
+  - '[HelloProxy] US-09 · VMESS'
+  - '[HelloProxy] US-13 · VMESS'
+  - '[HelloProxy] US-14 · VMESS'
+  - '[HelloProxy] US-15 · VMESS'
+  - '[HelloProxy] US-16 · VMESS'
+  - '[HelloProxy] US-17 · VMESS'
+  - '[HelloProxy] US-18 · VMESS'
+  - '[HelloProxy] US-23 · VMESS'
+  - '[HelloProxy] US-24 · VMESS'
+  - '[HelloProxy] US-33 · VMESS'
+  - '[HelloProxy] US-34 · VMESS'
+  - '[HelloProxy] US-35 · VMESS'
+  - '[HelloProxy] US-36 · VMESS'
+  - '[HelloProxy] US-37 · VMESS'
+  - '[HelloProxy] US-38 · VMESS'
+  - '[HelloProxy] US-40 · VMESS'
+  - '[HelloProxy] US-45 · VMESS'
+  - '[HelloProxy] US-46 · VMESS'
+  - '[HelloProxy] US-47 · VMESS'
+  - '[HelloProxy] US-50 · VMESS'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
