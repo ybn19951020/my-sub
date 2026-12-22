@@ -6656,6 +6656,186 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: '[奶蛙] 香港1'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12345
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 香港2'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12347
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 香港3'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12348
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 香港4'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12353
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 日本1'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12349
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 日本2'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12350
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 新加坡1'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12351
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 新加坡2'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12352
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 美国1'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12356
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 美国2'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12354
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 美国3'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12355
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
+- name: '[奶蛙] 德国1'
+  type: vless
+  server: naiwa.nwyun.xyz
+  port: 12346
+  uuid: d48d50a6-fe6e-4b7d-a4ca-aa77ac1509f3
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZamwFGCJTzQijCM8Ib649zh-ZgHOEj7UV5Cmq2AUq0k
+    short-id: e036c496
+    support-x25519mlkem768: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -7210,6 +7390,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -7756,6 +7948,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -8303,6 +8507,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -8536,6 +8752,13 @@ proxy-groups:
   - '[HelloProxy] US-46 · VMESS'
   - '[HelloProxy] US-47 · VMESS'
   - '[HelloProxy] US-50 · VMESS'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -8753,6 +8976,13 @@ proxy-groups:
   - '[HelloProxy] US-46 · VMESS'
   - '[HelloProxy] US-47 · VMESS'
   - '[HelloProxy] US-50 · VMESS'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -8970,6 +9200,13 @@ proxy-groups:
   - '[HelloProxy] US-46 · VMESS'
   - '[HelloProxy] US-47 · VMESS'
   - '[HelloProxy] US-50 · VMESS'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -9518,6 +9755,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10065,6 +10314,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10612,6 +10873,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -11159,6 +11432,18 @@ proxy-groups:
   - '[HelloProxy] SE-01 · VLESS'
   - '[HelloProxy] SE-01 · HYSTERIA2'
   - '[HelloProxy] SE-01 · VMESS'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
+  - '[奶蛙] 德国1'
 - name: 📱社交
   type: select
   proxies:
@@ -11213,6 +11498,10 @@ proxy-groups:
   - '[DaBao] HK香港(mibei77.com 米贝节点分享) (5)'
   - '[haiwanai] 🇭🇰 香港 01'
   - '[HelloProxy] HK-01 · TROJAN'
+  - '[奶蛙] 香港1'
+  - '[奶蛙] 香港2'
+  - '[奶蛙] 香港3'
+  - '[奶蛙] 香港4'
 - name: 🇯🇵日本
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -11242,6 +11531,8 @@ proxy-groups:
   - '[HelloProxy] JP-02 · VLESS'
   - '[HelloProxy] JP-03 · VLESS'
   - '[HelloProxy] JP-02 · TROJAN'
+  - '[奶蛙] 日本1'
+  - '[奶蛙] 日本2'
 - name: 🇸🇬新加坡
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -11263,6 +11554,8 @@ proxy-groups:
   - '[HelloProxy] SG-04 · VMESS'
   - '[HelloProxy] SG-03 · SS'
   - '[HelloProxy] SG-04 · SS'
+  - '[奶蛙] 新加坡1'
+  - '[奶蛙] 新加坡2'
 - name: 🇺🇸美国
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -11438,6 +11731,9 @@ proxy-groups:
   - '[HelloProxy] US-46 · VMESS'
   - '[HelloProxy] US-47 · VMESS'
   - '[HelloProxy] US-50 · VMESS'
+  - '[奶蛙] 美国1'
+  - '[奶蛙] 美国2'
+  - '[奶蛙] 美国3'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
