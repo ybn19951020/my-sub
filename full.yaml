@@ -3876,7 +3876,7 @@ proxies:
   type: anytls
   server: 38.65.91.104
   port: 10200
-  password: b5e60a73-f084-4615-bc70-9a4c92d2ee03
+  password: ce2bf583-78f6-40a3-8c34-117adddbe5b4
   udp: true
   sni: noded22.gykisjdcth.top
   skip-cert-verify: false
@@ -3885,7 +3885,7 @@ proxies:
   type: anytls
   server: 38.255.16.44
   port: 10200
-  password: 6e2af299-0ed7-4bcf-be92-98fafacc3869
+  password: b1bebfc8-e54b-434f-abe5-8aa733ae76a7
   udp: true
   sni: noded21.gykisjdcth.top
   skip-cert-verify: false
@@ -3894,9 +3894,162 @@ proxies:
   type: anytls
   server: 38.65.92.228
   port: 10200
-  password: 30805044-045d-4d99-af93-0108cc3ce3e7
+  password: 6e9d77ce-2a00-441c-9829-4e267da045f6
   udp: true
   sni: noded20.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准D1'
+  type: anytls
+  server: 38.145.223.130
+  port: 10022
+  password: 3b8a22a4-dba4-4014-a3f6-e0e6519f9ff4
+  udp: true
+  sni: noded1.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准D2'
+  type: anytls
+  server: 38.145.223.131
+  port: 10022
+  password: e2116652-b6e6-444d-a04f-31069810bcb1
+  udp: true
+  sni: noded2.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准D3'
+  type: anytls
+  server: 38.145.223.132
+  port: 10022
+  password: 3ec272e6-e81b-4cc5-94f8-6c6d6fe45267
+  udp: true
+  sni: noded3.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准D4'
+  type: anytls
+  server: 38.145.223.133
+  port: 10022
+  password: 1e1930c5-e11e-4cc4-88fa-f3df9444b3f1
+  udp: true
+  sni: noded4.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准D5'
+  type: anytls
+  server: 38.145.223.134
+  port: 10022
+  password: 8368b440-8270-4984-8b54-1855e17d4368
+  udp: true
+  sni: noded5.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准F1'
+  type: anytls
+  server: 23.224.250.51
+  port: 10022
+  password: 7b5e2352-5c99-4aa6-bdb6-720094dedf05
+  udp: true
+  sni: noded6.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准G1'
+  type: anytls
+  server: 185.173.225.34
+  port: 10022
+  password: 07c2df7e-7aba-4a5b-80d6-503aebee94fb
+  udp: true
+  sni: noded7.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准G2'
+  type: anytls
+  server: 185.173.225.35
+  port: 10022
+  password: 4a06838b-e7a4-4f8b-9dd7-7c3f30fe8d36
+  udp: true
+  sni: noded8.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准G3'
+  type: anytls
+  server: 185.173.225.36
+  port: 10022
+  password: 6e1f8a22-eef0-467f-8ffd-a5e44e758e69
+  udp: true
+  sni: noded9.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准G4'
+  type: anytls
+  server: 185.173.225.37
+  port: 10022
+  password: eb874cc1-42f7-4669-b55c-f9086612e0d6
+  udp: true
+  sni: noded10.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准H1'
+  type: anytls
+  server: 185.173.225.66
+  port: 10022
+  password: 6c24a70a-0a4e-4c65-a1e3-27f5122dea10
+  udp: true
+  sni: noded12.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准H2'
+  type: anytls
+  server: 185.173.225.67
+  port: 10022
+  password: 7e1ba6ad-2d3e-4bf6-aacd-c7759f0258ad
+  udp: true
+  sni: noded13.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准H3'
+  type: anytls
+  server: 185.173.225.68
+  port: 10022
+  password: 60f99401-e9f3-41aa-ba86-4c1bb69957b3
+  udp: true
+  sni: noded14.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准H4'
+  type: anytls
+  server: 185.173.225.69
+  port: 10022
+  password: 1b15268b-85fb-495b-bc65-e7bcf4b075c1
+  udp: true
+  sni: noded15.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS标准] 美国-标准H5'
+  type: anytls
+  server: 185.173.225.70
+  port: 10022
+  password: 3923e914-c886-47e0-8c86-99ae8e05fd31
+  udp: true
+  sni: noded16.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS高速] 美国-高速L1'
+  type: anytls
+  server: 38.64.63.99
+  port: 10200
+  password: e3d7277f-9255-431b-9562-f449f5321605
+  udp: true
+  sni: noded18.gykisjdcth.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: '[AnyTLS高速] 美国-高速L2'
+  type: anytls
+  server: 209.146.116.209
+  port: 10200
+  password: eb569bf7-358f-4c58-8fdc-bb423b556b4e
+  udp: true
+  sni: noded19.gykisjdcth.top
   skip-cert-verify: false
   client-fingerprint: chrome
 proxy-groups:
@@ -4190,6 +4343,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -4473,6 +4643,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -4494,6 +4681,8 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: 🤖GPT专用
   type: url-test
   url: https://chatgpt.com/
@@ -4583,6 +4772,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -4672,6 +4878,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -4761,6 +4984,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -5046,6 +5286,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -5211,6 +5468,23 @@ proxy-groups:
   - '[AnyTLS高速] 美国-高速L4'
   - '[AnyTLS高速] 美国-高速L5'
   - '[AnyTLS高速] 美国-高速L3'
+  - '[AnyTLS标准] 美国-标准D1'
+  - '[AnyTLS标准] 美国-标准D2'
+  - '[AnyTLS标准] 美国-标准D3'
+  - '[AnyTLS标准] 美国-标准D4'
+  - '[AnyTLS标准] 美国-标准D5'
+  - '[AnyTLS标准] 美国-标准F1'
+  - '[AnyTLS标准] 美国-标准G1'
+  - '[AnyTLS标准] 美国-标准G2'
+  - '[AnyTLS标准] 美国-标准G3'
+  - '[AnyTLS标准] 美国-标准G4'
+  - '[AnyTLS标准] 美国-标准H1'
+  - '[AnyTLS标准] 美国-标准H2'
+  - '[AnyTLS标准] 美国-标准H3'
+  - '[AnyTLS标准] 美国-标准H4'
+  - '[AnyTLS标准] 美国-标准H5'
+  - '[AnyTLS高速] 美国-高速L1'
+  - '[AnyTLS高速] 美国-高速L2'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
