@@ -49,15 +49,6 @@ proxy-providers:
       interval: 600
       url: https://www.gstatic.com/generate_204
 
-  61国家宽-1219:
-    type: http
-    url: "https://ai01.teleapi.top/sub-14dd3bb5fec3a8da0790bf4e12d41773f3a8966f34e2c815f970c114ba945eeb"
-    interval: 86400
-    path: ./providers/jia61-1219.yaml
-    health-check:
-      enable: true
-      interval: 600
-      url: https://www.gstatic.com/generate_204
 
   公开池HDYOU-1219:
     type: http
@@ -104,7 +95,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -127,7 +117,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -143,7 +132,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -160,7 +148,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -181,7 +168,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -202,7 +188,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -223,7 +208,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -244,7 +228,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -261,7 +244,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -278,7 +260,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -295,7 +276,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -321,7 +301,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -339,7 +318,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -357,7 +335,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
@@ -375,7 +352,6 @@ proxy-groups:
       - 防失联公益
       - yoyapai免费节点1216
       - 长期维护订阅-1218
-      - 61国家宽-1219
       - 公开池HDYOU-1219
       - 实测池lemonnova-1219
       - 公开池ts-sf-1219
