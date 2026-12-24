@@ -8237,6 +8237,213 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  type: hysteria2
+  server: 152.53.37.35
+  port: 52517
+  password: e153c69e-71e7-4c8b-a0e8-72b8a0a1583e
+  ports: 25000-32000
+  sni: addons.mozilla.org
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  type: tuic
+  server: 152.53.37.35
+  port: 18618
+  uuid: e153c69e-71e7-4c8b-a0e8-72b8a0a1583e
+  password: wqsWGUImKzmTQpnDEb4cRzUd6JWz
+  alpn:
+  - h3
+  congestion-controller: bbr
+  udp-relay-mode: native
+  sni: addons.mozilla.org
+  skip-cert-verify: true
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  type: anytls
+  server: 152.53.37.35
+  port: 56704
+  password: GfZA6edeVYtzVf5WfC48fVxB4uhB
+  udp: true
+  sni: addons.mozilla.org
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  type: ss
+  server: 152.53.37.35
+  port: 49759
+  cipher: 2022-blake3-aes-256-gcm
+  password: JXcEj64ExoHaf4NKfceYAMZPvlaIfTO7q9hZEgAaRao=
+  udp: true
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  type: trojan
+  server: 152.53.37.35
+  port: 20847
+  password: VNf3ClFUH0Up8ROGKLDKWGuihNrQ
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: true
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  type: hysteria2
+  server: 152.53.37.35
+  port: 52517
+  password: 80d754a2-c18f-5ef8-8c69-ebb38a2851d4
+  ports: 25000-32000
+  sni: addons.mozilla.org
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[阿喃临时] 🇧🇪 Tor-比利时'
+  type: vless
+  server: 152.53.37.35
+  port: 10002
+  uuid: 6c4459b6-139c-4937-97bc-8165cf7d8a72
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  type: vless
+  server: 152.53.37.35
+  port: 10011
+  uuid: 22313bbe-f1bf-4b9d-b63d-79019bbf0090
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  type: vless
+  server: 152.53.37.35
+  port: 10014
+  uuid: 5cddba71-9fd7-4825-8e20-4f6aaa382125
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  type: vless
+  server: 152.53.37.35
+  port: 10018
+  uuid: c52d45ae-d095-4076-959e-d70341c91310
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇻🇳 Tor-越南'
+  type: vless
+  server: 152.53.37.35
+  port: 10029
+  uuid: 1c1cd42a-4cf2-494f-bf6c-7f6ccb2c0f2a
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  type: vless
+  server: 152.53.37.35
+  port: 10031
+  uuid: 43e4d3ba-debf-4c0b-a2a0-3d9d112fd057
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇮🇩 Tor-印尼'
+  type: vless
+  server: 152.53.37.35
+  port: 10032
+  uuid: 22cdadb0-abb8-4cca-b226-4a2a4acff550
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  type: vless
+  server: 152.53.37.35
+  port: 10033
+  uuid: e9c0c5a5-3912-4a59-9532-5b177aa13a2c
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇳🇴 Tor-挪威'
+  type: vless
+  server: 152.53.37.35
+  port: 10051
+  uuid: 5cd7f0bc-06ae-46ca-b40c-aed4071b82eb
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇮🇹 意大利 Free SS-4'
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -8919,6 +9126,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -9593,6 +9817,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10268,6 +10509,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10605,6 +10863,12 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
   - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -10926,6 +11190,12 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
   - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -11247,6 +11517,12 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
   - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -11923,6 +12199,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -12598,6 +12891,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -13273,6 +13583,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -13948,6 +14275,23 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-3'
+  - '[阿喃临时] 🇧🇪 Tor-比利时'
+  - '[阿喃临时] 🇲🇽 Tor-墨西哥'
+  - '[阿喃临时] 🇨🇷 Tor-哥斯达黎加'
+  - '[阿喃临时] 🇵🇪 Tor-秘鲁'
+  - '[阿喃临时] 🇻🇳 Tor-越南'
+  - '[阿喃临时] 🇲🇩 Tor-摩尔多瓦'
+  - '[阿喃临时] 🇮🇩 Tor-印尼'
+  - '[阿喃临时] 🇭🇺 Tor-匈牙利'
+  - '[阿喃临时] 🇳🇴 Tor-挪威'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
 - name: 📱社交
   type: select
   proxies:
@@ -14308,6 +14652,12 @@ proxy-groups:
   - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
   - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
   - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 TUIC v5'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 AnyTLS'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Shadowsocks'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Trojan'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Hysteria2（WARP）'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
