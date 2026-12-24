@@ -8137,6 +8137,106 @@ proxies:
   sni: singapore.ruixing.fun
   type: hysteria2
   udp: true
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  type: vless
+  server: 152.53.37.35
+  port: 40932
+  uuid: e153c69e-71e7-4c8b-a0e8-72b8a0a1583e
+  udp: true
+  tls: true
+  servername: addons.mozilla.org
+  sni: addons.mozilla.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: af_RAL7QRzRAi4wKJa9WtCAjxYzkQSNc2etlifOOkDI
+    short-id: 6ba85179e30d4fc2
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  type: vless
+  server: ly.gudan.de
+  port: 443
+  uuid: e153c69e-71e7-4c8b-a0e8-72b8a0a1583e
+  udp: true
+  tls: true
+  servername: ly.gudan.de
+  sni: ly.gudan.de
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/cdn/f0a1fe9be046
+    host: ly.gudan.de
+    mode: auto
+- name: '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  type: vless
+  server: ly.gudan.de
+  port: 443
+  uuid: e153c69e-71e7-4c8b-a0e8-72b8a0a1583e
+  udp: true
+  tls: true
+  servername: ly.gudan.de
+  sni: ly.gudan.de
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-c07a0b66311b
+    headers:
+      Host: ly.gudan.de
+- name: '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  type: vless
+  server: 104.233.232.227
+  port: 443
+  uuid: 954e9f72-e972-4c0e-962e-f62a202e9b86
+  udp: true
+  tls: true
+  servername: stage.partners.nvbugs.nvidia.com
+  sni: stage.partners.nvbugs.nvidia.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 0lQg54bR9a9m18OD6Y9O9nAJ2GXUviPEPt2Ve1fM0xg
+    short-id: e5f9ab3877c4d0
+- name: '[阿喃临时] Cloudflare.Lian'
+  type: vless
+  server: mofa.kisskiss.store
+  port: 443
+  uuid: 5cf5899f-41df-4023-a9e7-fd48d1585053
+  udp: true
+  tls: true
+  servername: mofa.kisskiss.store
+  sni: mofa.kisskiss.store
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: mofa.kisskiss.store
+- name: '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  type: anytls
+  server: 72.249.200.68
+  port: 8443
+  password: afacef5b14b6e315f63a996d
+  udp: true
+  sni: 72.249.200.68
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[阿喃临时] 🇮🇹 意大利 Free SS-2'
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -8811,6 +8911,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -9477,6 +9585,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10144,6 +10260,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -10476,6 +10600,11 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -10792,6 +10921,11 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -11108,6 +11242,11 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -11776,6 +11915,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -12443,6 +12590,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -13110,6 +13265,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -13777,6 +13940,14 @@ proxy-groups:
   - '[FreeSubsCheck] 🇸🇬SG_23|3.5MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_24|3.8MB/s'
   - '[FreeSubsCheck] 🇸🇬SG_25|4.0MB/s'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] Cloudflare.Lian'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-1'
+  - '[阿喃临时] 🇮🇹 意大利 Free SS-2'
 - name: 📱社交
   type: select
   proxies:
@@ -14132,6 +14303,11 @@ proxy-groups:
   - '[Au1rxx] 美国-vmess-2164179585'
   - '[Au1rxx] 美国-vmess-2170447093'
   - '[Au1rxx] 美国-vmess-2152726913'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 Reality'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 XHTTP-CF'
+  - '[阿喃临时] 🇺🇸 美国 RS1000 VLESS-WS-CF'
+  - '[阿喃临时] 🇺🇸 美国 US-CN2 Reality'
+  - '[阿喃临时] 🇺🇸 美国 Free AnyTLS'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
