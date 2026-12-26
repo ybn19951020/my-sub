@@ -11239,6 +11239,78 @@ proxies:
   congestion-controller: bbr
   alpn:
   - h3
+- name: '[JoyTun] 🇭🇰 香港优选 01'
+  type: trojan
+  server: hk1s.joytun.net
+  port: 12563
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇭🇰 香港优选 02'
+  type: trojan
+  server: hkh4s.joytun.net
+  port: 12563
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇯🇵 日本精品'
+  type: trojan
+  server: jpvp.joytun.net
+  port: 12563
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇯🇵 日本标准 (原生)'
+  type: trojan
+  server: jpsh.joytun.net
+  port: 12563
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  type: trojan
+  server: pps1.joytun.net
+  port: 25122
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇲🇾 马来西亚旗舰'
+  type: trojan
+  server: mmj.joytun.net
+  port: 25122
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇺🇸 美国旗舰'
+  type: trojan
+  server: ppfs.joytun.net
+  port: 15623
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇺🇸 美国精品'
+  type: trojan
+  server: hocoe.joytun.net
+  port: 25122
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
+- name: '[JoyTun] 🇺🇸 美国优选'
+  type: trojan
+  server: uhabc.joytun.net
+  port: 12563
+  password: '2556c555-ef3d-4b96-a339-5b0381b1fec7'
+  udp: true
+  skip-cert-verify: false
+  network: tcp
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -12204,6 +12276,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -13161,6 +13242,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14119,6 +14209,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14592,6 +14691,12 @@ proxy-groups:
   - '[VestraNet] 美国-🇺🇸US-🚀@VPNine1'
   - '[VestraNet] 新加坡-🇸🇬[openproxylist.com]-2'
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -15049,6 +15154,12 @@ proxy-groups:
   - '[VestraNet] 美国-🇺🇸US-🚀@VPNine1'
   - '[VestraNet] 新加坡-🇸🇬[openproxylist.com]-2'
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -15506,6 +15617,12 @@ proxy-groups:
   - '[VestraNet] 美国-🇺🇸US-🚀@VPNine1'
   - '[VestraNet] 新加坡-🇸🇬[openproxylist.com]-2'
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -16465,6 +16582,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -17423,6 +17549,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -18381,6 +18516,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -19339,6 +19483,15 @@ proxy-groups:
   - '[VestraNet] 韩国-🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
   - '[VestraNet] 台湾-tuic-tw3.dexlos.com'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
+  - '[JoyTun] 🇲🇾 马来西亚旗舰'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 - name: 📱社交
   type: select
   proxies:
@@ -19421,6 +19574,8 @@ proxy-groups:
   - '[VestraNet] 🇭🇰 香港 | HKG'
   - '[VestraNet] 香港-A - 🇭🇰 HK 02 TG: @nodpai'
   - '[VestraNet] 香港-A - 🇭🇰 HK 01 TG: @nodpai'
+  - '[JoyTun] 🇭🇰 香港优选 01'
+  - '[JoyTun] 🇭🇰 香港优选 02'
 - name: 🇯🇵日本
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -19521,6 +19676,8 @@ proxy-groups:
   - '[VestraNet] 日本-🇯🇵[openproxylist.com]'
   - '[VestraNet] 日本-🇯🇵[openproxylist.com]-2'
   - '[VestraNet] 日本-tuic-de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com'
+  - '[JoyTun] 🇯🇵 日本精品'
+  - '[JoyTun] 🇯🇵 日本标准 (原生)'
 - name: 🇸🇬新加坡
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -19572,6 +19729,7 @@ proxy-groups:
   - '[VestraNet] 新加坡-🇸🇬[openproxylist.com]'
   - '[VestraNet] 新加坡-🇸🇬'
   - '[VestraNet] 新加坡-🇸🇬[openproxylist.com]-2'
+  - '[JoyTun] 🇸🇬 新加坡标准 (原生)'
 - name: 🇺🇸美国
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -19850,6 +20008,9 @@ proxy-groups:
   - '[VestraNet] 🇺🇸 美国 | USA'
   - '[VestraNet] 美国-🇺🇸249775'
   - '[VestraNet] 美国-🇺🇸US-🚀@VPNine1'
+  - '[JoyTun] 🇺🇸 美国旗舰'
+  - '[JoyTun] 🇺🇸 美国精品'
+  - '[JoyTun] 🇺🇸 美国优选'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
