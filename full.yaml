@@ -4062,6 +4062,157 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ljqdalu13..
   udp: true
+- name: '[原子助手] FR-01'
+  type: hysteria2
+  server: 51.159.161.60
+  port: 12923
+  udp: true
+  password: vHLNQ8oG9T8hJYvJUK2EOw==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: pAeBM6ZOHEF5
+- name: '[原子助手] FR-02'
+  type: hysteria2
+  server: 51.159.142.153
+  port: 12061
+  udp: true
+  password: 01heku2+BjfKXSwDlMrSPA==
+  sni: c.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: Rd037rHurlAt
+- name: '[原子助手] FR-03'
+  type: hysteria2
+  server: 78.232.5.41
+  port: 12274
+  udp: true
+  password: jfjLk59BnfsrpP9yqCEUHg==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: TYn5FKMveMHr
+- name: '[原子助手] FR-04'
+  type: hysteria2
+  server: 51.159.135.4
+  port: 12430
+  udp: true
+  password: KBQRuxu90DZ4lM9Ci3edDw==
+  sni: c.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: pQLNKoVssM-6
+- name: '[原子助手] FR-05'
+  type: hysteria2
+  server: 151.115.150.152
+  port: 12235
+  udp: true
+  password: /Q5+rEDaAoRF7fG4ORNvuA==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: jzw3xmtw0Utr
+- name: '[原子助手] CA-06'
+  type: hysteria2
+  server: 99.79.32.55
+  port: 12494
+  udp: true
+  password: jWG/srrzZWTzTYzoypDccg==
+  sni: b.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: EZlX4Po7_ftJ
+- name: '[原子助手] CA-07'
+  type: hysteria2
+  server: 15.175.215.2
+  port: 12967
+  udp: true
+  password: OGygy9TlUsCA3EGsKBSNsA==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: ntRVC5JIWZQD
+- name: '[原子助手] DE-08'
+  type: hysteria2
+  server: 18.195.202.61
+  port: 12511
+  udp: true
+  password: t7gAduqWLrJZoKuhRV24iQ==
+  sni: c.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: V6_aSuqdF_UX
+- name: '[原子助手] DE-09'
+  type: hysteria2
+  server: 3.70.157.16
+  port: 12592
+  udp: true
+  password: 3Ilz6rDnxre0WhpIS2DPIw==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: a6UEmMDJZMYB
+- name: '[原子助手] GB-10'
+  type: hysteria2
+  server: 18.134.228.163
+  port: 12543
+  udp: true
+  password: zZN46vWQkaKOPRIqyywrFw==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: IIO6A6hLvJkc
+- name: '[原子助手] GB-11'
+  type: ss
+  server: 18.175.44.135
+  port: 12987
+  udp: true
+  cipher: 2022-blake3-aes-128-gcm
+  password: N+kNbFvbT3w1sroTkklQ6g==
+- name: '[原子助手] US-Ohio-12'
+  type: hysteria2
+  server: 3.147.89.10
+  port: 12841
+  udp: true
+  password: GojCnr3K7qfc0M9PuIb41A==
+  sni: c.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: mvAp6rGf3cXU
+- name: '[原子助手] US-Ohio-13'
+  type: hysteria2
+  server: 13.184.194.108
+  port: 12646
+  udp: true
+  password: hud/eOaACAQeW6FwLH34jA==
+  sni: c.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 44owSVTkvE5O
+- name: '[原子助手] US-Ohio-14'
+  type: hysteria2
+  server: 18.227.102.111
+  port: 12076
+  udp: true
+  password: fEImX/chqdAycPCP1P1fEA==
+  sni: a.wtzaxuamm.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: yQR4lmOAfZ4X
+- name: '[原子助手] US-Virginia-15'
+  type: ss
+  server: 13.220.68.226
+  port: 12035
+  udp: true
+  cipher: 2022-blake3-aes-128-gcm
+  password: 3y0G16x6DPmmKOPp8+MPEg==
+- name: '[原子助手] US-Virginia-16'
+  type: ss
+  server: 100.54.38.147
+  port: 12373
+  udp: true
+  cipher: 2022-blake3-aes-128-gcm
+  password: Czmp7mSETf5lixMwv1gFMA==
 - name: '[DaBao] US美国(mibei77.com 米贝节点分享)'
   type: trojan
   server: 108.62.160.192
@@ -12293,6 +12444,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -13257,6 +13424,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14222,6 +14405,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14699,6 +14898,11 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -15160,6 +15364,11 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -15621,6 +15830,11 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -16587,6 +16801,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -17552,6 +17782,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -18517,6 +18763,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -19482,6 +19744,22 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国优选'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
+  - '[原子助手] FR-01'
+  - '[原子助手] FR-02'
+  - '[原子助手] FR-03'
+  - '[原子助手] FR-04'
+  - '[原子助手] FR-05'
+  - '[原子助手] CA-06'
+  - '[原子助手] CA-07'
+  - '[原子助手] DE-08'
+  - '[原子助手] DE-09'
+  - '[原子助手] GB-10'
+  - '[原子助手] GB-11'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 - name: 📱社交
   type: select
   proxies:
@@ -20000,6 +20278,11 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[原子助手] US-Ohio-12'
+  - '[原子助手] US-Ohio-13'
+  - '[原子助手] US-Ohio-14'
+  - '[原子助手] US-Virginia-15'
+  - '[原子助手] US-Virginia-16'
 rules:
 - DOMAIN-KEYWORD,doubao,DIRECT
 - DOMAIN-KEYWORD,douyin,DIRECT
