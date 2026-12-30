@@ -4048,6 +4048,20 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+- name: '[小羽] 日本 XY-ld152-40413'
+  type: ss
+  server: 18.181.181.171
+  port: 40413
+  cipher: chacha20-ietf-poly1305
+  password: ljqdalu13..
+  udp: true
+- name: '[小羽] 日本 XY-ld152-54013'
+  type: ss
+  server: 18.181.181.171
+  port: 54013
+  cipher: chacha20-ietf-poly1305
+  password: ljqdalu13..
+  udp: true
 - name: '[DaBao] US美国(mibei77.com 米贝节点分享)'
   type: trojan
   server: 108.62.160.192
@@ -12277,6 +12291,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -13239,6 +13255,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 自动最快
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14202,6 +14220,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 🚀高速组
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -14677,6 +14697,8 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: ✨Gemini专用
   type: url-test
   url: https://gemini.google.com/app
@@ -15136,6 +15158,8 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 🤖AI专用
   type: url-test
   url: https://claude.ai/
@@ -15595,6 +15619,8 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 📺流媒体
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -16559,6 +16585,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: ✈️Telegram
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -17522,6 +17550,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 🎮游戏
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -18485,6 +18515,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: ⬇️下载
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -19448,6 +19480,8 @@ proxy-groups:
   - '[JoyTun] 🇺🇸 美国旗舰'
   - '[JoyTun] 🇺🇸 美国精品'
   - '[JoyTun] 🇺🇸 美国优选'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 📱社交
   type: select
   proxies:
@@ -19635,6 +19669,8 @@ proxy-groups:
   - '[S5分享] 专线-日本02'
   - '[S5分享] 高速隧道-日本01'
   - '[S5分享] 高速隧道-日本02'
+  - '[小羽] 日本 XY-ld152-40413'
+  - '[小羽] 日本 XY-ld152-54013'
 - name: 🇸🇬新加坡
   type: url-test
   url: http://www.gstatic.com/generate_204
