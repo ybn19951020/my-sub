@@ -8602,131 +8602,145 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[S5分享] 香港1'
-  type: socks5
-  server: 39.98.38.197
-  port: 53131
-  username: s5sfnba
-  password: Ix7w7Th7788j6Oed
-  udp: true
-- name: '[S5分享] 香港2'
-  type: socks5
-  server: 39.98.38.197
-  port: 53132
-  username: s5ju1qg
-  password: HVenzEYcgdeAK5rP
-  udp: true
-- name: '[S5分享] 香港3'
-  type: socks5
-  server: 39.98.38.197
-  port: 53133
-  username: s510vd9
-  password: awwu1y3xDrIgNEC8
-  udp: true
-- name: '[S5分享] 香港4'
-  type: socks5
-  server: 39.98.38.197
-  port: 53134
-  username: s5cd1w9
-  password: eiiJdYKcxBjYAGOZ
-  udp: true
 - name: '[S5分享] 专线-香港01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53136
   username: s5bre0o
   password: WuGyBne2A5tDIBnu
   udp: true
 - name: '[S5分享] 专线-香港02'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53137
   username: s56cuk4
   password: w9wJwWsj2pe7bjbM
   udp: true
 - name: '[S5分享] 高速隧道-香港01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53138
   username: s5gb8a4
   password: yzM999C07jOfyUPL
   udp: true
 - name: '[S5分享] 高速隧道-香港02'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53139
   username: s52leq8
   password: XI02EKnFOnnLdm8A
   udp: true
 - name: '[S5分享] 专线-日本01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53140
   username: s5g9l82
   password: 7uMtMjiDA8wiMzce
   udp: true
 - name: '[S5分享] 专线-日本02'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53141
   username: s5jyv38
   password: kMMldPRdD8AwZngb
   udp: true
 - name: '[S5分享] 高速隧道-日本01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53142
   username: s53w08z
   password: dhj9iaYKRzwpA5YT
   udp: true
 - name: '[S5分享] 高速隧道-日本02'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53143
   username: s5r9okw
   password: oIKTnUT5xflfuBNM
   udp: true
 - name: '[S5分享] 专线-新加坡01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53144
   username: s573p7o
   password: 6CPIST8cC5kHlcJl
   udp: true
 - name: '[S5分享] 专线-新加坡03'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53145
   username: s5t7xt6
   password: JfMmx5cogf1L4zV5
   udp: true
 - name: '[S5分享] 高速隧道-新加坡01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53146
   username: s5pyg9z
   password: lM1LU7iidOsIswnw
   udp: true
 - name: '[S5分享] 高速隧道-新加坡02'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53147
   username: s5wv2sg
   password: moSilyWBRbMtWXlw
   udp: true
 - name: '[S5分享] 专线-台湾01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53148
   username: s5lg58v
   password: RWWAaKvHmceRE3wk
   udp: true
 - name: '[S5分享] 高速隧道-台湾01'
   type: socks5
-  server: 39.98.38.197
+  server: dl.fy.fj.kg
   port: 53149
   username: s5d80zi
   password: ihvQnPfNBbdRFaoI
+  udp: true
+- name: '[S5分享] 专线-香港03'
+  type: socks5
+  server: dl.fy.fj.kg
+  port: 53153
+  username: s5ucgit
+  password: 6ufb6HovBXp4gJyy
+  udp: true
+- name: '[S5分享] 高速隧道-香港03'
+  type: socks5
+  server: dl.fy.fj.kg
+  port: 53154
+  username: s54aw11
+  password: EWOeu7dCfwZfJej1
+  udp: true
+- name: '[S5分享] 专线-日本03'
+  type: socks5
+  server: dl.fy.fj.kg
+  port: 53155
+  username: s57ekxk
+  password: If3pQMVPwimUUbTy
+  udp: true
+- name: '[S5分享] 高速隧道-日本04'
+  type: socks5
+  server: dl.fy.fj.kg
+  port: 53156
+  username: s5oru46
+  password: 8vznIwkJU1IblqBn
+  udp: true
+- name: '[S5分享] 专线-新加坡04'
+  type: socks5
+  server: dl.fy.fj.kg
+  port: 53157
+  username: s51d67s
+  password: EeCGWVrpKU3vxeSL
+  udp: true
+- name: '[S5分享] 高速隧道-台湾02'
+  type: socks5
+  server: dl.fy.fj.kg
+  port: 53158
+  username: s5a1xz1
+  password: 0QrPyX2uiJi3geG8
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
@@ -12167,10 +12181,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -12185,6 +12195,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -13147,10 +13163,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -13165,6 +13177,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -14128,10 +14146,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -14146,6 +14160,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -14896,6 +14916,9 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
   - '[原子助手] US-Ohio-12'
@@ -15362,6 +15385,9 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
   - '[原子助手] US-Ohio-12'
@@ -15828,6 +15854,9 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
   - '[原子助手] US-Ohio-12'
@@ -16524,10 +16553,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -16542,6 +16567,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -17505,10 +17536,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -17523,6 +17550,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -18486,10 +18519,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -18504,6 +18533,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -19467,10 +19502,6 @@ proxy-groups:
   - '[阿喃临时] 🇭🇺 Tor-匈牙利'
   - '[阿喃临时] 🇳🇴 Tor-挪威'
   - '[阿喃临时] 🇮🇹 意大利 Free SS-4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
@@ -19485,6 +19516,12 @@ proxy-groups:
   - '[S5分享] 高速隧道-新加坡02'
   - '[S5分享] 专线-台湾01'
   - '[S5分享] 高速隧道-台湾01'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
+  - '[S5分享] 专线-新加坡04'
+  - '[S5分享] 高速隧道-台湾02'
   - '[Au1rxx] 日本-vless-2221093789'
   - '[Au1rxx] 日本-vless-2224522969'
   - '[Au1rxx] 日本-vless-1926288582'
@@ -19818,14 +19855,12 @@ proxy-groups:
   - '[奶蛙] 香港2'
   - '[奶蛙] 香港3'
   - '[奶蛙] 香港4'
-  - '[S5分享] 香港1'
-  - '[S5分享] 香港2'
-  - '[S5分享] 香港3'
-  - '[S5分享] 香港4'
   - '[S5分享] 专线-香港01'
   - '[S5分享] 专线-香港02'
   - '[S5分享] 高速隧道-香港01'
   - '[S5分享] 高速隧道-香港02'
+  - '[S5分享] 专线-香港03'
+  - '[S5分享] 高速隧道-香港03'
   - '[nodesradar] 香港-🇭🇰 Hong Kong 01'
   - '[ripaojiedian] 香港|@ripaojiedian'
   - '[ripaojiedian] 香港2|@ripaojiedian'
@@ -19947,6 +19982,8 @@ proxy-groups:
   - '[S5分享] 专线-日本02'
   - '[S5分享] 高速隧道-日本01'
   - '[S5分享] 高速隧道-日本02'
+  - '[S5分享] 专线-日本03'
+  - '[S5分享] 高速隧道-日本04'
   - '[小羽] 日本 XY-ld152-40413'
   - '[小羽] 日本 XY-ld152-54013'
 - name: 🇸🇬新加坡
@@ -20004,6 +20041,7 @@ proxy-groups:
   - '[S5分享] 专线-新加坡03'
   - '[S5分享] 高速隧道-新加坡01'
   - '[S5分享] 高速隧道-新加坡02'
+  - '[S5分享] 专线-新加坡04'
 - name: 🇺🇸美国
   type: url-test
   url: http://www.gstatic.com/generate_204
