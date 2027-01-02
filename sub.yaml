@@ -220,6 +220,15 @@ proxy-providers:
       enable: true
       interval: 600
       url: https://www.gstatic.com/generate_204
+  公开池WLget-0102:
+    type: http
+    url: https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt
+    interval: 21600
+    path: ./providers/wlget0102.yaml
+    health-check:
+      enable: true
+      interval: 600
+      url: https://www.gstatic.com/generate_204
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -246,6 +255,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   proxies:
   - 自动最快
   - 🤖GPT专用
@@ -282,6 +292,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -310,6 +321,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -339,6 +351,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -372,6 +385,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: https://chatgpt.com/
   interval: 120
   tolerance: 50
@@ -405,6 +419,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: https://gemini.google.com/app
   interval: 120
   tolerance: 50
@@ -438,6 +453,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -471,6 +487,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -500,6 +517,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -529,6 +547,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -558,6 +577,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -595,6 +615,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -625,6 +646,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -655,6 +677,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -685,6 +708,7 @@ proxy-groups:
   - 实测池nostalume-0101
   - 公开池v2raydog-0101
   - 公开池looomix快池-0101
+  - 公开池WLget-0102
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
